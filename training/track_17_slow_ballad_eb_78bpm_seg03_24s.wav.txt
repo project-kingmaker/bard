@@ -1,0 +1,5 @@
+genre: slow ballad
+key: eb
+bpm: 78
+model_description: |
+    The audio features a jazz piano playing a slow ballad with a transition to a faster tempo. A saxophone solo is also present. The overall mood is romantic.

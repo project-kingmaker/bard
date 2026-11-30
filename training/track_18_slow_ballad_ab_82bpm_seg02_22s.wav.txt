@@ -1,0 +1,5 @@
+genre: slow ballad
+key: ab
+bpm: 82
+model_description: |
+    In the jazz recording, I can identify a piano playing the melody with a saxophone solo in between. There's also a drum set playing a slow beat, contributing to the overall laid-back mood of the piece. The key is A minor, the time signature is 4/4, and the tempo is approximately 82 BPM.

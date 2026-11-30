@@ -1,0 +1,5 @@
+genre: slow ballad
+key: bb
+bpm: 84
+model_description: |
+    In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a slow ballad beat with brushes, creating a relaxed atmosphere. There's a transition at approximately 3:00 when the piano switches to a bluesy chord progression, marking the beginning of a new section. The mood of the recording is slow and relaxing, suitable for a Sunday morning or a quiet evening at home.

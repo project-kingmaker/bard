@@ -1,0 +1,5 @@
+genre: slow ballad
+key: c
+bpm: 76
+model_description: |
+    In the jazz recording, I can identify a piano playing a slow ballad with a chord progression of F# major, G# major, and C major. A drum kit accompanies the piano with a steady beat, adding a sense of continuity. There's a transition at approximately 4:30 when the key changes to A major. The overall mood of the piece is slow and soothing, evoking a sense of relaxation.

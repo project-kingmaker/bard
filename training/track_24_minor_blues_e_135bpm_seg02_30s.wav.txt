@@ -1,0 +1,5 @@
+genre: minor blues
+key: e
+bpm: 135
+model_description: |
+    In this jazz recording, I can identify an electric guitar playing a complex melody with a shift to a bluesy chord progression. A bass guitar accompanies with a walking bassline. A drum kit plays a swing pattern with a snare emphasis on the second count. The mood of the piece seems to be melancholic yet lively, typical of many jazz compositions. There are no vocals, but the instruments convey a rich musical narrative.

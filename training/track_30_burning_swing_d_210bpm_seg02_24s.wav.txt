@@ -1,0 +1,5 @@
+genre: burning swing
+key: d
+bpm: 210
+model_description: |
+    The audio features a jazz recording with a burning swing in D# minor at 210 BPM. Instruments include piano, guitar, drums, and bass. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition to a bluesy chord progression after the sax solo. The overall mood is lively.

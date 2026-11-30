@@ -1,0 +1,5 @@
+genre: burning swing
+key: bb
+bpm: 190
+model_description: |
+    The audio features a jazz recording with a burning swing in Bb major at 190 BPM. Instruments include piano, guitar, drums, and bass. A saxophone plays a solo in the foreground between 2:00 and 4:00. There's a transition at 4:00 as the key changes to A# major. The mood is lively.

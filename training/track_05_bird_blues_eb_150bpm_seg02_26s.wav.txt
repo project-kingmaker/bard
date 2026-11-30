@@ -1,0 +1,5 @@
+genre: bird blues
+key: eb
+bpm: 150
+model_description: |
+    The audio features a jazz recording with a saxophone solo and transitions between D# minor, A# major, and F# major chords. The mood is reminiscent of a rainstorm.

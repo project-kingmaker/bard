@@ -1,0 +1,5 @@
+genre: minor blues
+key: a
+bpm: 128
+model_description: |
+    In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and a snare playing a syncopated pattern. A e-guitar is strumming chords in the midrange. The overall mood of the track is chill and easygoing. There are no solos, but the transitions between instruments are smooth.

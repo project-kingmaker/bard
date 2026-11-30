@@ -1,0 +1,5 @@
+genre: spiced blues
+key: b
+bpm: 136
+model_description: |
+    The audio features a slow-tempo jazz piece in B major with a 4/4 time signature and a chord progression of F# major, E major, G# major, and D# minor. A saxophone plays a solo, and the piece has a relaxed mood.

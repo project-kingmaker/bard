@@ -1,0 +1,5 @@
+genre: slow ballad
+key: bb
+bpm: 84
+model_description: |
+    In the jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a swing pattern with snare rolls on every alternate count. The mood of the piece is slow and bluesy. A saxophone plays a solo in the foreground between 3:00 and 6:00.

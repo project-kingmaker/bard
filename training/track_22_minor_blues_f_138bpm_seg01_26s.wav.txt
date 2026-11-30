@@ -1,0 +1,5 @@
+genre: minor blues
+key: f
+bpm: 138
+model_description: |
+    In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A saxophone plays a solo in the foreground towards the end of the loop. The overall mood of the track is lighthearted, suitable for a classy restaurant or coffee shop.

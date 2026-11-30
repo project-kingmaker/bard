@@ -1,0 +1,5 @@
+genre: burning swing
+key: bb
+bpm: 190
+model_description: |
+    The audio features a jazz instrumental with a saxophone solo and a transition into a bluesy section. The mood is upbeat and suitable for a classy restaurant or a night club. Instruments include piano, bass, drums, and electric guitar. The music starts at timestamp 0.0 and ends at 10.0.

@@ -1,0 +1,5 @@
+genre: minor blues
+key: g
+bpm: 132
+model_description: |
+    The audio features a jazz piano playing a chord progression with a bluesy feel, including a shift to a major key. A bass guitar plays a simple line behind the piano. There's a transition when the piano switches to a bluesy chord progression. The overall mood is mellow and easygoing.

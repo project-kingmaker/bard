@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in EB at 185 BPM. a jazz instrumental with a saxophone solo and a transition into a bluesy section. The mood is upbeat. Instruments include piano, bass, drums, and electric guitar. The piece is in Eb major, with a 4/4 time signature and a tempo of 185.23 bpm.",
+  "genre": "burning swing",
+  "key": "eb",
+  "bpm": 185,
+  "raw_description": "The audio features a jazz instrumental with a saxophone solo and a transition into a bluesy section. The mood is upbeat. Instruments include piano, bass, drums, and electric guitar. The piece is in Eb major, with a 4/4 time signature and a tempo of 185.23 bpm.",
+  "cleaned_description": "a jazz instrumental with a saxophone solo and a transition into a bluesy section. The mood is upbeat. Instruments include piano, bass, drums, and electric guitar. The piece is in Eb major, with a 4/4 time signature and a tempo of 185.23 bpm.",
+  "source_sidecar": "track_29_burning_swing_eb_185bpm_seg01_30s.wav.txt"
+}

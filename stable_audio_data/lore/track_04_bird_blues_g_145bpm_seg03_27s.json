@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in G at 145 BPM. a piano playing the main melody with a saxophone solo in between. There's also a bass guitar and an electric guitar providing backing. The overall mood of the piece is chill and easygoing. Notable events include a piano solo from 2:30 to 4:00 and a saxophone solo from 4:00 to 6:00.",
+  "genre": "bird blues",
+  "key": "g",
+  "bpm": 145,
+  "raw_description": "In the jazz recording, I can identify a piano playing the main melody with a saxophone solo in between. There's also a bass guitar and an electric guitar providing backing. The overall mood of the piece is chill and easygoing. Notable events include a piano solo from 2:30 to 4:00 and a saxophone solo from 4:00 to 6:00.",
+  "cleaned_description": "a piano playing the main melody with a saxophone solo in between. There's also a bass guitar and an electric guitar providing backing. The overall mood of the piece is chill and easygoing. Notable events include a piano solo from 2:30 to 4:00 and a saxophone solo from 4:00 to 6:00.",
+  "source_sidecar": "track_04_bird_blues_g_145bpm_seg03_27s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in A at 122 BPM. a saxophone playing a solo with a transition into a bluesy chord progression. The overall mood of the piece is relaxed and nostalgic, reminiscent of a Sunday afternoon at the local jazz club. Notable events include a saxophone solo from 2:30 to 4:00 and a smooth chord transition at 3:00 to 3:30.",
+  "genre": "medium swing",
+  "key": "a",
+  "bpm": 122,
+  "raw_description": "In the jazz recording, I can identify a saxophone playing a solo with a transition into a bluesy chord progression. The overall mood of the piece is relaxed and nostalgic, reminiscent of a Sunday afternoon at the local jazz club. Notable events include a saxophone solo from 2:30 to 4:00 and a smooth chord transition at 3:00 to 3:30.",
+  "cleaned_description": "a saxophone playing a solo with a transition into a bluesy chord progression. The overall mood of the piece is relaxed and nostalgic, reminiscent of a Sunday afternoon at the local jazz club. Notable events include a saxophone solo from 2:30 to 4:00 and a smooth chord transition at 3:00 to 3:30.",
+  "source_sidecar": "track_12_medium_swing_a_122bpm_seg02_23s.wav.txt"
+}

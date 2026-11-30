@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in G at 205 BPM. a jazz recording with a saxophone solo and a transition into a bluesy section. Instruments include piano, bass, drums, and electric guitar. The mood is upbeat.",
+  "genre": "burning swing",
+  "key": "g",
+  "bpm": 205,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and a transition into a bluesy section. Instruments include piano, bass, drums, and electric guitar. The mood is upbeat.",
+  "cleaned_description": "a jazz recording with a saxophone solo and a transition into a bluesy section. Instruments include piano, bass, drums, and electric guitar. The mood is upbeat.",
+  "source_sidecar": "track_28_burning_swing_g_205bpm_seg02_24s.wav.txt"
+}

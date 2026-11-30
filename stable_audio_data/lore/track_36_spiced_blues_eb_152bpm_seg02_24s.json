@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in EB at 152 BPM. an organ and guitar playing a spiced blues progression in Eb major with a tempo of 152 BPM. There's a chord progression of F# major, A# major, and D# major. A guitar solo is prominent from 2:30 to 4:00. There's no drums, but the music has a groovy feel.",
+  "genre": "spiced blues",
+  "key": "eb",
+  "bpm": 152,
+  "raw_description": "The jazz recording features an organ and guitar playing a spiced blues progression in Eb major with a tempo of 152 BPM. There's a chord progression of F# major, A# major, and D# major. A guitar solo is prominent from 2:30 to 4:00. There's no drums, but the music has a groovy feel.",
+  "cleaned_description": "an organ and guitar playing a spiced blues progression in Eb major with a tempo of 152 BPM. There's a chord progression of F# major, A# major, and D# major. A guitar solo is prominent from 2:30 to 4:00. There's no drums, but the music has a groovy feel.",
+  "source_sidecar": "track_36_spiced_blues_eb_152bpm_seg02_24s.wav.txt"
+}

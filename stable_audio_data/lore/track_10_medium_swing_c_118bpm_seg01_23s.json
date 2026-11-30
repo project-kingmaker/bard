@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in C at 118 BPM. a saxophone playing a solo with a transition into a bluesy melody. The music is set in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature. There's also a chord progression that includes C major, A major, G# major, and E major. The mood of the piece is described as a 'classic mood,' suitable for a classy restaurant or coffee shop.",
+  "genre": "medium swing",
+  "key": "c",
+  "bpm": 118,
+  "raw_description": "In the jazz recording, I can identify a saxophone playing a solo with a transition into a bluesy melody. The music is set in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature. There's also a chord progression that includes C major, A major, G# major, and E major. The mood of the piece is described as a 'classic mood,' suitable for a classy restaurant or coffee shop.",
+  "cleaned_description": "a saxophone playing a solo with a transition into a bluesy melody. The music is set in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature. There's also a chord progression that includes C major, A major, G# major, and E major. The mood of the piece is described as a 'classic mood,' suitable for a classy restaurant or coffee shop.",
+  "source_sidecar": "track_10_medium_swing_c_118bpm_seg01_23s.wav.txt"
+}

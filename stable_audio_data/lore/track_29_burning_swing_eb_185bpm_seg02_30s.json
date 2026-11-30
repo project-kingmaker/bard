@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in EB at 185 BPM. a jazz instrumental with an electric guitarist and a vibraphone. There's a transition to a piano solo at the 3-minute mark. The overall mood is chill.",
+  "genre": "burning swing",
+  "key": "eb",
+  "bpm": 185,
+  "raw_description": "The audio features a jazz instrumental with an electric guitarist and a vibraphone. There's a transition to a piano solo at the 3-minute mark. The overall mood is chill.",
+  "cleaned_description": "a jazz instrumental with an electric guitarist and a vibraphone. There's a transition to a piano solo at the 3-minute mark. The overall mood is chill.",
+  "source_sidecar": "track_29_burning_swing_eb_185bpm_seg02_30s.wav.txt"
+}

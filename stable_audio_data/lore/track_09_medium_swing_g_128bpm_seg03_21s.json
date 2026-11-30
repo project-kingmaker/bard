@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in G at 128 BPM. a piano playing chords and a melody, a saxophone solo, and a transition to a bluesy section. The overall mood seems to be relaxed and easygoing.柴可夫斯基的《胡桃夹子》是F#大调，4/4拍子。",
+  "genre": "medium swing",
+  "key": "g",
+  "bpm": 128,
+  "raw_description": "In the jazz recording, I can identify a piano playing chords and a melody, a saxophone solo, and a transition to a bluesy section. The overall mood seems to be relaxed and easygoing.柴可夫斯基的《胡桃夹子》是F#大调，4/4拍子。",
+  "cleaned_description": "a piano playing chords and a melody, a saxophone solo, and a transition to a bluesy section. The overall mood seems to be relaxed and easygoing.柴可夫斯基的《胡桃夹子》是F#大调，4/4拍子。",
+  "source_sidecar": "track_09_medium_swing_g_128bpm_seg03_21s.wav.txt"
+}

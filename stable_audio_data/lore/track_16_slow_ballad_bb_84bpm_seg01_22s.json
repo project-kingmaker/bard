@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in BB at 84 BPM. a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a slow ballad beat with brushes, creating a relaxed atmosphere. There's a transition at approximately 3:00 when the piano switches to a bluesy chord progression, marking the beginning of a new section. The mood of the recording is slow and relaxing, suitable for a Sunday morning or a quiet evening at home.",
+  "genre": "slow ballad",
+  "key": "bb",
+  "bpm": 84,
+  "raw_description": "In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a slow ballad beat with brushes, creating a relaxed atmosphere. There's a transition at approximately 3:00 when the piano switches to a bluesy chord progression, marking the beginning of a new section. The mood of the recording is slow and relaxing, suitable for a Sunday morning or a quiet evening at home.",
+  "cleaned_description": "a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a slow ballad beat with brushes, creating a relaxed atmosphere. There's a transition at approximately 3:00 when the piano switches to a bluesy chord progression, marking the beginning of a new section. The mood of the recording is slow and relaxing, suitable for a Sunday morning or a quiet evening at home.",
+  "source_sidecar": "track_16_slow_ballad_bb_84bpm_seg01_22s.wav.txt"
+}

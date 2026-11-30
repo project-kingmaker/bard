@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in E at 135 BPM. an electric guitar playing a complex melody with a shift to a bluesy chord progression. A bass guitar accompanies with a walking bassline. A drum kit plays a swing pattern with a snare emphasis on the second count. The mood of the piece seems to be melancholic yet lively, typical of many jazz compositions. There are no vocals, but the instruments convey a rich musical narrative.",
+  "genre": "minor blues",
+  "key": "e",
+  "bpm": 135,
+  "raw_description": "In this jazz recording, I can identify an electric guitar playing a complex melody with a shift to a bluesy chord progression. A bass guitar accompanies with a walking bassline. A drum kit plays a swing pattern with a snare emphasis on the second count. The mood of the piece seems to be melancholic yet lively, typical of many jazz compositions. There are no vocals, but the instruments convey a rich musical narrative.",
+  "cleaned_description": "an electric guitar playing a complex melody with a shift to a bluesy chord progression. A bass guitar accompanies with a walking bassline. A drum kit plays a swing pattern with a snare emphasis on the second count. The mood of the piece seems to be melancholic yet lively, typical of many jazz compositions. There are no vocals, but the instruments convey a rich musical narrative.",
+  "source_sidecar": "track_24_minor_blues_e_135bpm_seg02_30s.wav.txt"
+}

@@ -1,0 +1,19 @@
+{
+  "dataset_type": "audio_dir",
+  "datasets": [
+    {
+      "id": "jazz_blues_training",
+      "path": "audio",
+      "custom_metadata_module": "metadata_module.py",
+      "weight": 1.0
+    }
+  ],
+  "random_crop": true,
+  "volume_norm": true,
+  "volume_norm_param": [
+    -16,
+    2
+  ],
+  "strip_silence": false,
+  "drop_last": true
+}

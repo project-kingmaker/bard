@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in G at 145 BPM. a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a swing pattern with a snare on the backbeat. A synth sound in the background adds texture. There's a transition where the bass switches to a higher register. The overall mood of the piece is lighthearted and mellow. Notable events occur at timestamps (3:00) when the bass switches to a higher register, and (4:00) when the drums play a snare on the backbeat.",
+  "genre": "bird blues",
+  "key": "g",
+  "bpm": 145,
+  "raw_description": "In the jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a swing pattern with a snare on the backbeat. A synth sound in the background adds texture. There's a transition where the bass switches to a higher register. The overall mood of the piece is lighthearted and mellow. Notable events occur at timestamps (3:00) when the bass switches to a higher register, and (4:00) when the drums play a snare on the backbeat.",
+  "cleaned_description": "a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit plays a swing pattern with a snare on the backbeat. A synth sound in the background adds texture. There's a transition where the bass switches to a higher register. The overall mood of the piece is lighthearted and mellow. Notable events occur at timestamps (3:00) when the bass switches to a higher register, and (4:00) when the drums play a snare on the backbeat.",
+  "source_sidecar": "track_04_bird_blues_g_145bpm_seg02_27s.wav.txt"
+}

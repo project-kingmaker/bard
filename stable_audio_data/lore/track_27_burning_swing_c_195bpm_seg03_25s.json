@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in C at 195 BPM. a saxophone playing a solo, a piano and a bass guitar accompanying with chords, and an electric guitar playing a transition. The overall mood of the piece is upbeat and energetic. A notable event is the saxophone solo, which starts at 3:00 and ends at 5:00.",
+  "genre": "burning swing",
+  "key": "c",
+  "bpm": 195,
+  "raw_description": "In this jazz recording, I can identify a saxophone playing a solo, a piano and a bass guitar accompanying with chords, and an electric guitar playing a transition. The overall mood of the piece is upbeat and energetic. A notable event is the saxophone solo, which starts at 3:00 and ends at 5:00.",
+  "cleaned_description": "a saxophone playing a solo, a piano and a bass guitar accompanying with chords, and an electric guitar playing a transition. The overall mood of the piece is upbeat and energetic. A notable event is the saxophone solo, which starts at 3:00 and ends at 5:00.",
+  "source_sidecar": "track_27_burning_swing_c_195bpm_seg03_25s.wav.txt"
+}

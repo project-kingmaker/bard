@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in EB at 150 BPM. a jazz recording with a saxophone solo and transitions between D# minor, A# major, and F# major chords. The mood is reminiscent of a rainstorm.",
+  "genre": "bird blues",
+  "key": "eb",
+  "bpm": 150,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and transitions between D# minor, A# major, and F# major chords. The mood is reminiscent of a rainstorm.",
+  "cleaned_description": "a jazz recording with a saxophone solo and transitions between D# minor, A# major, and F# major chords. The mood is reminiscent of a rainstorm.",
+  "source_sidecar": "track_05_bird_blues_eb_150bpm_seg02_26s.wav.txt"
+}

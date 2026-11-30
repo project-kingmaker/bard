@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in D at 210 BPM. a jazz recording with a saxophone solo and a transition into a bluesy section. The music is in the key of D# minor, with a tempo of 210 BPM and a 4/4 time signature.",
+  "genre": "burning swing",
+  "key": "d",
+  "bpm": 210,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and a transition into a bluesy section. The music is in the key of D# minor, with a tempo of 210 BPM and a 4/4 time signature.",
+  "cleaned_description": "a jazz recording with a saxophone solo and a transition into a bluesy section. The music is in the key of D# minor, with a tempo of 210 BPM and a 4/4 time signature.",
+  "source_sidecar": "track_30_burning_swing_d_210bpm_seg01_24s.wav.txt"
+}

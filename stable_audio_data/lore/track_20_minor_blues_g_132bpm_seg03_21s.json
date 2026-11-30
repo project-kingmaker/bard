@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in G at 132 BPM. a piano playing chords with a swing feel, a bass doing chromatic and moving lines, and a drum set playing a simple beat with a transition to a bluesy feel. The mood is lighthearted.",
+  "genre": "minor blues",
+  "key": "g",
+  "bpm": 132,
+  "raw_description": "The jazz recording features a piano playing chords with a swing feel, a bass doing chromatic and moving lines, and a drum set playing a simple beat with a transition to a bluesy feel. The mood is lighthearted.",
+  "cleaned_description": "a piano playing chords with a swing feel, a bass doing chromatic and moving lines, and a drum set playing a simple beat with a transition to a bluesy feel. The mood is lighthearted.",
+  "source_sidecar": "track_20_minor_blues_g_132bpm_seg03_21s.wav.txt"
+}

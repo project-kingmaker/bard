@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in G at 80 BPM. a piano playing a slow melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is relaxing and suitable for a classy restaurant or coffee shop environment.",
+  "genre": "slow ballad",
+  "key": "g",
+  "bpm": 80,
+  "raw_description": "In the jazz recording, I can identify a piano playing a slow melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is relaxing and suitable for a classy restaurant or coffee shop environment.",
+  "cleaned_description": "a piano playing a slow melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is relaxing and suitable for a classy restaurant or coffee shop environment.",
+  "source_sidecar": "track_14_slow_ballad_g_80bpm_seg02_23s.wav.txt"
+}

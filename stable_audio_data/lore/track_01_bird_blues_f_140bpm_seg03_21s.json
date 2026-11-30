@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in F at 140 BPM. a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the offbeat and a kick on the backbeat. A e-guitar is strumming chords in the midrange. The overall mood of the track is chill and easygoing. A saxophone solo can be heard in the middle of the track.",
+  "genre": "bird blues",
+  "key": "f",
+  "bpm": 140,
+  "raw_description": "In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the offbeat and a kick on the backbeat. A e-guitar is strumming chords in the midrange. The overall mood of the track is chill and easygoing. A saxophone solo can be heard in the middle of the track.",
+  "cleaned_description": "a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the offbeat and a kick on the backbeat. A e-guitar is strumming chords in the midrange. The overall mood of the track is chill and easygoing. A saxophone solo can be heard in the middle of the track.",
+  "source_sidecar": "track_01_bird_blues_f_140bpm_seg03_21s.wav.txt"
+}

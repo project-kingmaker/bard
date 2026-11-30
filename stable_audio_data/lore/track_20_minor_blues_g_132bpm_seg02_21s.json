@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in G at 132 BPM. a jazz piano playing a chord progression with a bluesy feel, including a shift to F# major. A bass guitar plays a groovy bassline alongside. There's also a saxophone solo in the foreground. The overall mood is chill.",
+  "genre": "minor blues",
+  "key": "g",
+  "bpm": 132,
+  "raw_description": "The audio features a jazz piano playing a chord progression with a bluesy feel, including a shift to F# major. A bass guitar plays a groovy bassline alongside. There's also a saxophone solo in the foreground. The overall mood is chill.",
+  "cleaned_description": "a jazz piano playing a chord progression with a bluesy feel, including a shift to F# major. A bass guitar plays a groovy bassline alongside. There's also a saxophone solo in the foreground. The overall mood is chill.",
+  "source_sidecar": "track_20_minor_blues_g_132bpm_seg02_21s.wav.txt"
+}

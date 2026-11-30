@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in BB at 155 BPM. a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is lively, suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is Bb major, the time signature is 4/4, and the tempo is approximately 155 BPM.",
+  "genre": "bird blues",
+  "key": "bb",
+  "bpm": 155,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is lively, suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is Bb major, the time signature is 4/4, and the tempo is approximately 155 BPM.",
+  "cleaned_description": "a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is lively, suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is Bb major, the time signature is 4/4, and the tempo is approximately 155 BPM.",
+  "source_sidecar": "track_02_bird_blues_bb_155bpm_seg02_25s.wav.txt"
+}

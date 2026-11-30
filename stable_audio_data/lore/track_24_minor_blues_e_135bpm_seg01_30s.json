@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in E at 135 BPM. an organ, electric guitar, and a bass. There's also a drum beat with a snare emphasis on the third count. The music transitions between B major, A# minor, and F# major chords. There's a bluesy feel with a slow tempo, making it suitable for a Sunday morning懒床派对.",
+  "genre": "minor blues",
+  "key": "e",
+  "bpm": 135,
+  "raw_description": "In the jazz recording, I can identify an organ, electric guitar, and a bass. There's also a drum beat with a snare emphasis on the third count. The music transitions between B major, A# minor, and F# major chords. There's a bluesy feel with a slow tempo, making it suitable for a Sunday morning懒床派对.",
+  "cleaned_description": "an organ, electric guitar, and a bass. There's also a drum beat with a snare emphasis on the third count. The music transitions between B major, A# minor, and F# major chords. There's a bluesy feel with a slow tempo, making it suitable for a Sunday morning懒床派对.",
+  "source_sidecar": "track_24_minor_blues_e_135bpm_seg01_30s.wav.txt"
+}

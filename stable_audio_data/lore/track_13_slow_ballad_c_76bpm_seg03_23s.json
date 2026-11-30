@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in C at 76 BPM. a piano playing a slow ballad with a chord progression of F# major, G# major, and C major. A drum kit accompanies the piano with a steady beat, adding a sense of continuity. There's a transition at approximately 4:30 when the key changes to A major. The overall mood of the piece is slow and soothing, evoking a sense of relaxation.",
+  "genre": "slow ballad",
+  "key": "c",
+  "bpm": 76,
+  "raw_description": "In the jazz recording, I can identify a piano playing a slow ballad with a chord progression of F# major, G# major, and C major. A drum kit accompanies the piano with a steady beat, adding a sense of continuity. There's a transition at approximately 4:30 when the key changes to A major. The overall mood of the piece is slow and soothing, evoking a sense of relaxation.",
+  "cleaned_description": "a piano playing a slow ballad with a chord progression of F# major, G# major, and C major. A drum kit accompanies the piano with a steady beat, adding a sense of continuity. There's a transition at approximately 4:30 when the key changes to A major. The overall mood of the piece is slow and soothing, evoking a sense of relaxation.",
+  "source_sidecar": "track_13_slow_ballad_c_76bpm_seg03_23s.wav.txt"
+}

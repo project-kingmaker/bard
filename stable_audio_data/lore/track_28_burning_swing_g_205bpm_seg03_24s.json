@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in G at 205 BPM. a saxophone soloing over a progression of chords including F# major, B major, and C# major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style. There are no specific transitions mentioned, but the saxophone solo suggests a moment where the melody is taking the lead. The music plays from the beginning at timestamp 0.00 until timestamp 29.124.",
+  "genre": "burning swing",
+  "key": "g",
+  "bpm": 205,
+  "raw_description": "In this jazz recording, I can identify a saxophone soloing over a progression of chords including F# major, B major, and C# major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style. There are no specific transitions mentioned, but the saxophone solo suggests a moment where the melody is taking the lead. The music plays from the beginning at timestamp 0.00 until timestamp 29.124.",
+  "cleaned_description": "a saxophone soloing over a progression of chords including F# major, B major, and C# major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style. There are no specific transitions mentioned, but the saxophone solo suggests a moment where the melody is taking the lead. The music plays from the beginning at timestamp 0.00 until timestamp 29.124.",
+  "source_sidecar": "track_28_burning_swing_g_205bpm_seg03_24s.wav.txt"
+}

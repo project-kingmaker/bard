@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in F at 200 BPM. a saxophone solo, which starts at approximately 3 minutes and 21 seconds. There's also a transition to a bluesy chord progression at 4 minutes and 10 seconds. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "genre": "burning swing",
+  "key": "f",
+  "bpm": 200,
+  "raw_description": "In this jazz recording, I can identify a saxophone solo, which starts at approximately 3 minutes and 21 seconds. There's also a transition to a bluesy chord progression at 4 minutes and 10 seconds. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "cleaned_description": "a saxophone solo, which starts at approximately 3 minutes and 21 seconds. There's also a transition to a bluesy chord progression at 4 minutes and 10 seconds. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "source_sidecar": "track_26_burning_swing_f_200bpm_seg01_25s.wav.txt"
+}

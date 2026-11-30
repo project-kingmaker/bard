@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in C at 118 BPM. a saxophone playing a solo with a transition into a bluesy melody. The music has a medium swing feel, which contributes to a relaxed yet lively mood. It's in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature.",
+  "genre": "medium swing",
+  "key": "c",
+  "bpm": 118,
+  "raw_description": "In the jazz recording, I can identify a saxophone playing a solo with a transition into a bluesy melody. The music has a medium swing feel, which contributes to a relaxed yet lively mood. It's in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature.",
+  "cleaned_description": "a saxophone playing a solo with a transition into a bluesy melody. The music has a medium swing feel, which contributes to a relaxed yet lively mood. It's in the key of C major, with a tempo of 118.01 bpm and a 4/4 time signature.",
+  "source_sidecar": "track_10_medium_swing_c_118bpm_seg02_23s.wav.txt"
+}

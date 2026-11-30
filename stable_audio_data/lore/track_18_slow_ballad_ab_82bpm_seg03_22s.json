@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in AB at 82 BPM. a piano playing a slow melody with a transition to a bluesy chord progression. A saxophone plays a solo in the foreground towards the end. The overall mood of the piece is relaxed and nostalgic.",
+  "genre": "slow ballad",
+  "key": "ab",
+  "bpm": 82,
+  "raw_description": "In this jazz recording, I can identify a piano playing a slow melody with a transition to a bluesy chord progression. A saxophone plays a solo in the foreground towards the end. The overall mood of the piece is relaxed and nostalgic.",
+  "cleaned_description": "a piano playing a slow melody with a transition to a bluesy chord progression. A saxophone plays a solo in the foreground towards the end. The overall mood of the piece is relaxed and nostalgic.",
+  "source_sidecar": "track_18_slow_ballad_ab_82bpm_seg03_22s.wav.txt"
+}

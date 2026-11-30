@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in EB at 78 BPM. a jazz piano playing a slow ballad with a transition to a faster tempo. A saxophone solo is also present. The overall mood is romantic.",
+  "genre": "slow ballad",
+  "key": "eb",
+  "bpm": 78,
+  "raw_description": "The audio features a jazz piano playing a slow ballad with a transition to a faster tempo. A saxophone solo is also present. The overall mood is romantic.",
+  "cleaned_description": "a jazz piano playing a slow ballad with a transition to a faster tempo. A saxophone solo is also present. The overall mood is romantic.",
+  "source_sidecar": "track_17_slow_ballad_eb_78bpm_seg03_24s.wav.txt"
+}

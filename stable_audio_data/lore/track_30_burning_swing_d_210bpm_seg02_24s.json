@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in D at 210 BPM. a jazz recording with a burning swing in D# minor at 210 BPM. Instruments include piano, guitar, drums, and bass. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition to a bluesy chord progression after the sax solo. The overall mood is lively.",
+  "genre": "burning swing",
+  "key": "d",
+  "bpm": 210,
+  "raw_description": "The audio features a jazz recording with a burning swing in D# minor at 210 BPM. Instruments include piano, guitar, drums, and bass. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition to a bluesy chord progression after the sax solo. The overall mood is lively.",
+  "cleaned_description": "a jazz recording with a burning swing in D# minor at 210 BPM. Instruments include piano, guitar, drums, and bass. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition to a bluesy chord progression after the sax solo. The overall mood is lively.",
+  "source_sidecar": "track_30_burning_swing_d_210bpm_seg02_24s.wav.txt"
+}

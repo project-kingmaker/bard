@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in G at 145 BPM. a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is relaxed and suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is G minor, the time signature is 4/4, and the tempo is 145.037 bpm.",
+  "genre": "bird blues",
+  "key": "g",
+  "bpm": 145,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is relaxed and suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is G minor, the time signature is 4/4, and the tempo is 145.037 bpm.",
+  "cleaned_description": "a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is relaxed and suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is G minor, the time signature is 4/4, and the tempo is 145.037 bpm.",
+  "source_sidecar": "track_04_bird_blues_g_145bpm_seg01_27s.wav.txt"
+}

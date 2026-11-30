@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in DB at 130 BPM. an electric guitar solo over a progression of chords including F# major, C# major, and A major. The mood is described as cool.",
+  "genre": "spiced blues",
+  "key": "db",
+  "bpm": 130,
+  "raw_description": "The jazz recording features an electric guitar solo over a progression of chords including F# major, C# major, and A major. The mood is described as cool.",
+  "cleaned_description": "an electric guitar solo over a progression of chords including F# major, C# major, and A major. The mood is described as cool.",
+  "source_sidecar": "track_31_spiced_blues_db_130bpm_seg03_21s.wav.txt"
+}

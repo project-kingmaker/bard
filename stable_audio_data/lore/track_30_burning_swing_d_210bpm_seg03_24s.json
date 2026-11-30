@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in D at 210 BPM. a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from B major to D major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "genre": "burning swing",
+  "key": "d",
+  "bpm": 210,
+  "raw_description": "In this jazz recording, I can identify a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from B major to D major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "cleaned_description": "a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from B major to D major. The overall mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "source_sidecar": "track_30_burning_swing_d_210bpm_seg03_24s.wav.txt"
+}

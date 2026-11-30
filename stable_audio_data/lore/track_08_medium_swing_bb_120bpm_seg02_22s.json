@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in BB at 120 BPM. a piano playing the chords with a swing feel, indicating a medium swing tempo of around 120 BPM. There's also a guitar playing a solo in the foreground. The overall mood of the piece seems lighthearted and mellow.",
+  "genre": "medium swing",
+  "key": "bb",
+  "bpm": 120,
+  "raw_description": "In the jazz recording, I can identify a piano playing the chords with a swing feel, indicating a medium swing tempo of around 120 BPM. There's also a guitar playing a solo in the foreground. The overall mood of the piece seems lighthearted and mellow.",
+  "cleaned_description": "a piano playing the chords with a swing feel, indicating a medium swing tempo of around 120 BPM. There's also a guitar playing a solo in the foreground. The overall mood of the piece seems lighthearted and mellow.",
+  "source_sidecar": "track_08_medium_swing_bb_120bpm_seg02_22s.wav.txt"
+}

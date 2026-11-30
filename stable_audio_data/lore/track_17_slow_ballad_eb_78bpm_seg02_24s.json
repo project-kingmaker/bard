@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in EB at 78 BPM. a piano playing a soft melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is slow and balladic, suitable for a relaxed setting.",
+  "genre": "slow ballad",
+  "key": "eb",
+  "bpm": 78,
+  "raw_description": "In the jazz recording, I can identify a piano playing a soft melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is slow and balladic, suitable for a relaxed setting.",
+  "cleaned_description": "a piano playing a soft melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is slow and balladic, suitable for a relaxed setting.",
+  "source_sidecar": "track_17_slow_ballad_eb_78bpm_seg02_24s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in G at 128 BPM. a saxophone playing a solo with a transition into a bluesy melody. The genre is jazz, the key is G major, the time signature is 4/4, and the tempo is 128.028 bpm.",
+  "genre": "medium swing",
+  "key": "g",
+  "bpm": 128,
+  "raw_description": "In the jazz recording, I can identify a saxophone playing a solo with a transition into a bluesy melody. The genre is jazz, the key is G major, the time signature is 4/4, and the tempo is 128.028 bpm.",
+  "cleaned_description": "a saxophone playing a solo with a transition into a bluesy melody. The genre is jazz, the key is G major, the time signature is 4/4, and the tempo is 128.028 bpm.",
+  "source_sidecar": "track_09_medium_swing_g_128bpm_seg02_21s.wav.txt"
+}

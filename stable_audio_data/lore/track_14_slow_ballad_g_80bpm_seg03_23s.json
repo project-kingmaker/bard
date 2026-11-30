@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in G at 80 BPM. a jazz piano playing a slow ballad with a chord progression of F# major, G# major, and D# minor. A drum solo is also present with a snare emphasis on the fourth beat. The mood of the piece is nostalgic and reminiscent of an 80s beachy detective TV show.",
+  "genre": "slow ballad",
+  "key": "g",
+  "bpm": 80,
+  "raw_description": "The audio features a jazz piano playing a slow ballad with a chord progression of F# major, G# major, and D# minor. A drum solo is also present with a snare emphasis on the fourth beat. The mood of the piece is nostalgic and reminiscent of an 80s beachy detective TV show.",
+  "cleaned_description": "a jazz piano playing a slow ballad with a chord progression of F# major, G# major, and D# minor. A drum solo is also present with a snare emphasis on the fourth beat. The mood of the piece is nostalgic and reminiscent of an 80s beachy detective TV show.",
+  "source_sidecar": "track_14_slow_ballad_g_80bpm_seg03_23s.wav.txt"
+}

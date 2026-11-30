@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in D at 125 BPM. a piano playing a chord progression with a bluesy feel, and a saxophone solo that starts at approximately 3:20. There's also a transition to a higher key that occurs around 4:30. The overall mood of the piece seems to be melancholic, typical of the minor key it's in.",
+  "genre": "minor blues",
+  "key": "d",
+  "bpm": 125,
+  "raw_description": "In the jazz recording, I can identify a piano playing a chord progression with a bluesy feel, and a saxophone solo that starts at approximately 3:20. There's also a transition to a higher key that occurs around 4:30. The overall mood of the piece seems to be melancholic, typical of the minor key it's in.",
+  "cleaned_description": "a piano playing a chord progression with a bluesy feel, and a saxophone solo that starts at approximately 3:20. There's also a transition to a higher key that occurs around 4:30. The overall mood of the piece seems to be melancholic, typical of the minor key it's in.",
+  "source_sidecar": "track_19_minor_blues_d_125bpm_seg01_22s.wav.txt"
+}

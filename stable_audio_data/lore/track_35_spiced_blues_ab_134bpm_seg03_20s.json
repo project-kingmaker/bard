@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in AB at 134 BPM. a piano playing a complex melody with a shift to a bluesy chord progression. A saxophone plays a solo in between, adding a smooth and soulful touch to the piece. There's also a bass guitar that provides a steady rhythm and a drum kit that keeps the beat. The overall mood of the piece is relaxed and easygoing.",
+  "genre": "spiced blues",
+  "key": "ab",
+  "bpm": 134,
+  "raw_description": "In the jazz recording, I can identify a piano playing a complex melody with a shift to a bluesy chord progression. A saxophone plays a solo in between, adding a smooth and soulful touch to the piece. There's also a bass guitar that provides a steady rhythm and a drum kit that keeps the beat. The overall mood of the piece is relaxed and easygoing.",
+  "cleaned_description": "a piano playing a complex melody with a shift to a bluesy chord progression. A saxophone plays a solo in between, adding a smooth and soulful touch to the piece. There's also a bass guitar that provides a steady rhythm and a drum kit that keeps the beat. The overall mood of the piece is relaxed and easygoing.",
+  "source_sidecar": "track_35_spiced_blues_ab_134bpm_seg03_20s.wav.txt"
+}

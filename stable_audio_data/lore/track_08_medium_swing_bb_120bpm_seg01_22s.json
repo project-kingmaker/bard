@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in BB at 120 BPM. a piano playing a chord progression with a bluesy feel, suitable for a scene in a movie taking place in a semi-rural area of France. A transition occurs when a saxophone joins, adding a layer of complexity to the melody. The overall mood of the piece is complex, blending elements of jazz with a sense of narrative剧情.",
+  "genre": "medium swing",
+  "key": "bb",
+  "bpm": 120,
+  "raw_description": "In the jazz recording, I can identify a piano playing a chord progression with a bluesy feel, suitable for a scene in a movie taking place in a semi-rural area of France. A transition occurs when a saxophone joins, adding a layer of complexity to the melody. The overall mood of the piece is complex, blending elements of jazz with a sense of narrative剧情.",
+  "cleaned_description": "a piano playing a chord progression with a bluesy feel, suitable for a scene in a movie taking place in a semi-rural area of France. A transition occurs when a saxophone joins, adding a layer of complexity to the melody. The overall mood of the piece is complex, blending elements of jazz with a sense of narrative剧情.",
+  "source_sidecar": "track_08_medium_swing_bb_120bpm_seg01_22s.wav.txt"
+}

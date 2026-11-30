@@ -1,0 +1,9 @@
+{
+  "prompt": "A medium swing in BB at 120 BPM. a piano playing a chord progression with a saxophone solo in between. There's also a transition to a bluesy section with an electric guitar. The overall mood of the piece is relaxed and easygoing. Notable events include the piano-saxophone solo at approximately 2:00 to 4:00 and the shift to blues at 6:00 to 8:00.",
+  "genre": "medium swing",
+  "key": "bb",
+  "bpm": 120,
+  "raw_description": "In the jazz recording, I can identify a piano playing a chord progression with a saxophone solo in between. There's also a transition to a bluesy section with an electric guitar. The overall mood of the piece is relaxed and easygoing. Notable events include the piano-saxophone solo at approximately 2:00 to 4:00 and the shift to blues at 6:00 to 8:00.",
+  "cleaned_description": "a piano playing a chord progression with a saxophone solo in between. There's also a transition to a bluesy section with an electric guitar. The overall mood of the piece is relaxed and easygoing. Notable events include the piano-saxophone solo at approximately 2:00 to 4:00 and the shift to blues at 6:00 to 8:00.",
+  "source_sidecar": "track_08_medium_swing_bb_120bpm_seg03_22s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A burning swing in F at 200 BPM. a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from F# major to F# minor. The mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "genre": "burning swing",
+  "key": "f",
+  "bpm": 200,
+  "raw_description": "In this jazz recording, I can identify a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from F# major to F# minor. The mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "cleaned_description": "a saxophone solo that occurs between 3:00 and 4:30. There's also a transition at 2:30 where the music changes key from F# major to F# minor. The mood of the piece is upbeat and energetic, typical of a swing jazz style.",
+  "source_sidecar": "track_26_burning_swing_f_200bpm_seg02_25s.wav.txt"
+}

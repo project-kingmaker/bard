@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in AB at 134 BPM. a jazz recording with a spiced blues in Ab major at a tempo of 134 BPM. Instruments include piano, guitar, and drums. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition at 4:00 when the guitar switches to a bluesy chord progression. The overall mood is chill.",
+  "genre": "spiced blues",
+  "key": "ab",
+  "bpm": 134,
+  "raw_description": "The audio features a jazz recording with a spiced blues in Ab major at a tempo of 134 BPM. Instruments include piano, guitar, and drums. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition at 4:00 when the guitar switches to a bluesy chord progression. The overall mood is chill.",
+  "cleaned_description": "a jazz recording with a spiced blues in Ab major at a tempo of 134 BPM. Instruments include piano, guitar, and drums. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition at 4:00 when the guitar switches to a bluesy chord progression. The overall mood is chill.",
+  "source_sidecar": "track_35_spiced_blues_ab_134bpm_seg02_20s.wav.txt"
+}

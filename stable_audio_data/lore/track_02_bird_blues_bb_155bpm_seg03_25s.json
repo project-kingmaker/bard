@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in BB at 155 BPM. a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and snare hits on the off-beats. A synth sound is playing a repetitive chord progression in the background. There is a transition where the bass switches to a higher register. The overall mood of the piece is chill and easygoing.",
+  "genre": "bird blues",
+  "key": "bb",
+  "bpm": 155,
+  "raw_description": "In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and snare hits on the off-beats. A synth sound is playing a repetitive chord progression in the background. There is a transition where the bass switches to a higher register. The overall mood of the piece is chill and easygoing.",
+  "cleaned_description": "a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and snare hits on the off-beats. A synth sound is playing a repetitive chord progression in the background. There is a transition where the bass switches to a higher register. The overall mood of the piece is chill and easygoing.",
+  "source_sidecar": "track_02_bird_blues_bb_155bpm_seg03_25s.wav.txt"
+}

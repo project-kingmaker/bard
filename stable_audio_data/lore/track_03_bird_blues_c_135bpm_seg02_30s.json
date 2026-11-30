@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in C at 135 BPM. a slow-tempo jazz piece in C# minor with a 4/4 time signature and a chord progression of F# major, G# major, E major, and C# minor. A saxophone plays a solo, and the mood is described as cool.",
+  "genre": "bird blues",
+  "key": "c",
+  "bpm": 135,
+  "raw_description": "The audio features a slow-tempo jazz piece in C# minor with a 4/4 time signature and a chord progression of F# major, G# major, E major, and C# minor. A saxophone plays a solo, and the mood is described as cool.",
+  "cleaned_description": "a slow-tempo jazz piece in C# minor with a 4/4 time signature and a chord progression of F# major, G# major, E major, and C# minor. A saxophone plays a solo, and the mood is described as cool.",
+  "source_sidecar": "track_03_bird_blues_c_135bpm_seg02_30s.wav.txt"
+}

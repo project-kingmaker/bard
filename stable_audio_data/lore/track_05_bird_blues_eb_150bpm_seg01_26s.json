@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in EB at 150 BPM. a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The key is Eb major, the time signature is 4/4, and the tempo is approximately 150 BPM.",
+  "genre": "bird blues",
+  "key": "eb",
+  "bpm": 150,
+  "raw_description": "The audio features a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The key is Eb major, the time signature is 4/4, and the tempo is approximately 150 BPM.",
+  "cleaned_description": "a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The key is Eb major, the time signature is 4/4, and the tempo is approximately 150 BPM.",
+  "source_sidecar": "track_05_bird_blues_eb_150bpm_seg01_26s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in AB at 82 BPM. a piano playing the melody with a saxophone solo in between. There's also a drum set playing a slow beat, contributing to the overall laid-back mood of the piece. The key is A minor, the time signature is 4/4, and the tempo is approximately 82 BPM.",
+  "genre": "slow ballad",
+  "key": "ab",
+  "bpm": 82,
+  "raw_description": "In the jazz recording, I can identify a piano playing the melody with a saxophone solo in between. There's also a drum set playing a slow beat, contributing to the overall laid-back mood of the piece. The key is A minor, the time signature is 4/4, and the tempo is approximately 82 BPM.",
+  "cleaned_description": "a piano playing the melody with a saxophone solo in between. There's also a drum set playing a slow beat, contributing to the overall laid-back mood of the piece. The key is A minor, the time signature is 4/4, and the tempo is approximately 82 BPM.",
+  "source_sidecar": "track_18_slow_ballad_ab_82bpm_seg02_22s.wav.txt"
+}

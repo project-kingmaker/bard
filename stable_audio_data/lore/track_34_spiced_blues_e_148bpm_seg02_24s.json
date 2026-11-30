@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in E at 148 BPM. an organ and guitar. There's a transition at approximately 2:30, leading into a solo played on the electric guitar. The overall mood is chill.",
+  "genre": "spiced blues",
+  "key": "e",
+  "bpm": 148,
+  "raw_description": "The jazz recording features an organ and guitar. There's a transition at approximately 2:30, leading into a solo played on the electric guitar. The overall mood is chill.",
+  "cleaned_description": "an organ and guitar. There's a transition at approximately 2:30, leading into a solo played on the electric guitar. The overall mood is chill.",
+  "source_sidecar": "track_34_spiced_blues_e_148bpm_seg02_24s.wav.txt"
+}

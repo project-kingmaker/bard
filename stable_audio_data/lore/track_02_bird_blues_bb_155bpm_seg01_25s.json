@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in BB at 155 BPM. a saxophone solo over a progression of chords including G# major, A# major, and F# major. The overall mood is chill.",
+  "genre": "bird blues",
+  "key": "bb",
+  "bpm": 155,
+  "raw_description": "The recording features a saxophone solo over a progression of chords including G# major, A# major, and F# major. The overall mood is chill.",
+  "cleaned_description": "a saxophone solo over a progression of chords including G# major, A# major, and F# major. The overall mood is chill.",
+  "source_sidecar": "track_02_bird_blues_bb_155bpm_seg01_25s.wav.txt"
+}

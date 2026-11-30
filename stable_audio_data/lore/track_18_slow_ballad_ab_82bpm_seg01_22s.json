@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in AB at 82 BPM. a piano playing a slow ballad with a chord progression alternating between G# major and A# minor. A saxophone solo can be heard over the piano in the middle of the track. The overall mood of the piece is slow and relaxing.",
+  "genre": "slow ballad",
+  "key": "ab",
+  "bpm": 82,
+  "raw_description": "In this jazz recording, I can identify a piano playing a slow ballad with a chord progression alternating between G# major and A# minor. A saxophone solo can be heard over the piano in the middle of the track. The overall mood of the piece is slow and relaxing.",
+  "cleaned_description": "a piano playing a slow ballad with a chord progression alternating between G# major and A# minor. A saxophone solo can be heard over the piano in the middle of the track. The overall mood of the piece is slow and relaxing.",
+  "source_sidecar": "track_18_slow_ballad_ab_82bpm_seg01_22s.wav.txt"
+}

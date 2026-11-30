@@ -1,0 +1,9 @@
+{
+  "prompt": "A bird blues in EB at 150 BPM. an organ and electric guitar playing a chill melody with a transition into a bluesy chord progression. There's also a saxophone solo in the middle of the track. The mood is easygoing.",
+  "genre": "bird blues",
+  "key": "eb",
+  "bpm": 150,
+  "raw_description": "The jazz recording features an organ and electric guitar playing a chill melody with a transition into a bluesy chord progression. There's also a saxophone solo in the middle of the track. The mood is easygoing.",
+  "cleaned_description": "an organ and electric guitar playing a chill melody with a transition into a bluesy chord progression. There's also a saxophone solo in the middle of the track. The mood is easygoing.",
+  "source_sidecar": "track_05_bird_blues_eb_150bpm_seg03_26s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in A at 128 BPM. a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and a snare playing a syncopated pattern. A guitar is strumming chords. There is a transition where the piano switches to a bluesy chord progression. The overall mood of the piece is bluesy and easygoing.",
+  "genre": "minor blues",
+  "key": "a",
+  "bpm": 128,
+  "raw_description": "In this jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and a snare playing a syncopated pattern. A guitar is strumming chords. There is a transition where the piano switches to a bluesy chord progression. The overall mood of the piece is bluesy and easygoing.",
+  "cleaned_description": "a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a kick on every beat and a snare playing a syncopated pattern. A guitar is strumming chords. There is a transition where the piano switches to a bluesy chord progression. The overall mood of the piece is bluesy and easygoing.",
+  "source_sidecar": "track_23_minor_blues_a_128bpm_seg01_21s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A slow ballad in BB at 84 BPM. a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a slow ballad beat with brushes, creating a relaxed atmosphere. A saxophone plays a short solo in the foreground before fading into the background. The overall mood of the piece is chill and suitable for a classy restaurant or a coffee shop.",
+  "genre": "slow ballad",
+  "key": "bb",
+  "bpm": 84,
+  "raw_description": "In the jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a slow ballad beat with brushes, creating a relaxed atmosphere. A saxophone plays a short solo in the foreground before fading into the background. The overall mood of the piece is chill and suitable for a classy restaurant or a coffee shop.",
+  "cleaned_description": "a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a slow ballad beat with brushes, creating a relaxed atmosphere. A saxophone plays a short solo in the foreground before fading into the background. The overall mood of the piece is chill and suitable for a classy restaurant or a coffee shop.",
+  "source_sidecar": "track_16_slow_ballad_bb_84bpm_seg03_22s.wav.txt"
+}

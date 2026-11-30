@@ -1,0 +1,9 @@
+{
+  "prompt": "A minor blues in F at 138 BPM. a piano playing the melody with a bass doing chromatic and moving lines behind. A saxophone plays a solo in the foreground over the chords. There's also a drum kit and an electric guitar providing rhythm. The overall mood of the piece seems melancholic, suitable for a rainy day.",
+  "genre": "minor blues",
+  "key": "f",
+  "bpm": 138,
+  "raw_description": "In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A saxophone plays a solo in the foreground over the chords. There's also a drum kit and an electric guitar providing rhythm. The overall mood of the piece seems melancholic, suitable for a rainy day.",
+  "cleaned_description": "a piano playing the melody with a bass doing chromatic and moving lines behind. A saxophone plays a solo in the foreground over the chords. There's also a drum kit and an electric guitar providing rhythm. The overall mood of the piece seems melancholic, suitable for a rainy day.",
+  "source_sidecar": "track_22_minor_blues_f_138bpm_seg02_26s.wav.txt"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A spiced blues in B at 136 BPM. a slow-tempo jazz piece in B major with a 4/4 time signature and a chord progression of F# major, E major, G# major, and D# minor. A saxophone plays a solo, and the piece has a relaxed mood.",
+  "genre": "spiced blues",
+  "key": "b",
+  "bpm": 136,
+  "raw_description": "The audio features a slow-tempo jazz piece in B major with a 4/4 time signature and a chord progression of F# major, E major, G# major, and D# minor. A saxophone plays a solo, and the piece has a relaxed mood.",
+  "cleaned_description": "a slow-tempo jazz piece in B major with a 4/4 time signature and a chord progression of F# major, E major, G# major, and D# minor. A saxophone plays a solo, and the piece has a relaxed mood.",
+  "source_sidecar": "track_33_spiced_blues_b_136bpm_seg01_30s.wav.txt"
+}

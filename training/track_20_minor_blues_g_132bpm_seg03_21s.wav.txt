@@ -1,5 +1,0 @@
-genre: minor blues
-key: g
-bpm: 132
-model_description: |
-    The jazz recording features a piano playing chords with a swing feel, a bass doing chromatic and moving lines, and a drum set playing a simple beat with a transition to a bluesy feel. The mood is lighthearted.

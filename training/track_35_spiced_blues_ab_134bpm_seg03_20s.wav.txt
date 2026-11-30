@@ -1,5 +1,0 @@
-genre: spiced blues
-key: ab
-bpm: 134
-model_description: |
-    In the jazz recording, I can identify a piano playing a complex melody with a shift to a bluesy chord progression. A saxophone plays a solo in between, adding a smooth and soulful touch to the piece. There's also a bass guitar that provides a steady rhythm and a drum kit that keeps the beat. The overall mood of the piece is relaxed and easygoing.

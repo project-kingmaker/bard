@@ -1,5 +1,0 @@
-genre: slow ballad
-key: g
-bpm: 80
-model_description: |
-    In the jazz recording, I can identify a piano playing a slow melody with a transition to a saxophone solo in the middle of the track. The overall mood of the piece is relaxing and suitable for a classy restaurant or coffee shop environment.

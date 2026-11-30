@@ -1,2 +1,25 @@
+# macOS
 .DS_Store
-training/__pycache__/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# Training outputs (6GB+)
+musicgen_lora_training/
+
+# Generated audio
+generated/
+
+# Large data files (keep in repo but don't track if accidentally added)
+*.pt
+*.safetensors
+*.ckpt
+*.bin

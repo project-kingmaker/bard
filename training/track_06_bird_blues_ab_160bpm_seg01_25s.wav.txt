@@ -1,5 +1,0 @@
-genre: bird blues
-key: ab
-bpm: 160
-model_description: |
-    In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the backbeat. A saxophone plays a solo in the foreground. The overall mood of the piece is lighthearted and easygoing. It's suitable for a Sunday morning or a coffee shop atmosphere. Notable events include a piano transition at approximately 2:00 and a saxophone solo starting at 3:30.

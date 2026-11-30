@@ -1,5 +1,0 @@
-genre: slow ballad
-key: ab
-bpm: 82
-model_description: |
-    In this jazz recording, I can identify a piano playing a slow ballad with a chord progression alternating between G# major and A# minor. A saxophone solo can be heard over the piano in the middle of the track. The overall mood of the piece is slow and relaxing.

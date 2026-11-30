@@ -9,9 +9,8 @@ import sys
 
 SILENCE_THRESHOLD = -30  # dB
 SILENCE_DURATION = 0.5   # seconds
-MIN_SEGMENT = 30         # seconds
-MAX_SEGMENT = 45         # seconds
-AUDIO_DIR = os.path.join(os.path.dirname(__file__), "soundtracks")
+MAX_SEGMENT = 30         # seconds (all segments must fit Qwen2-Audio-7B-Instruct limit)
+AUDIO_DIR = os.path.join(os.path.dirname(__file__), "tracks")
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "training")
 
 
@@ -85,19 +84,8 @@ def slice_track(
     """Slice the trimmed audio into 30–45s segments. Returns list of output files."""
     trimmed_duration = trim_end - leading_end
 
-    # Determine segment count so each segment is between MIN_SEGMENT and MAX_SEGMENT
-    if trimmed_duration < MIN_SEGMENT:
-        # Track is too short to split meaningfully
-        count = 1
-    else:
-        # Start with the maximum number of segments (each >= MIN_SEGMENT)
-        count = max(1, math.floor(trimmed_duration / MIN_SEGMENT))
-        # If that makes segments too long (> MAX_SEGMENT), increase count
-        while trimmed_duration / count > MAX_SEGMENT:
-            count += 1
-        # If we can't fit all segments in the range, force 1
-        if count > 1 and trimmed_duration / count < MIN_SEGMENT:
-            count = 1
+    # Divide into equal 30s segments; the last segment gets any remainder (≤ 30s)
+    count = math.ceil(trimmed_duration / MAX_SEGMENT)
 
     segment_duration = trimmed_duration / count
 

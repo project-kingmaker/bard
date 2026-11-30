@@ -4,7 +4,7 @@
 
 ### `soundtrack_to_training.py`
 
-Slices audio tracks from `soundtracks/` into 30–45 second segments for training, and writes them to `training/`.
+Slices audio tracks from `tracks/` into 30-second segments for training, and writes them to `training/`.
 
 #### Usage
 
@@ -14,13 +14,11 @@ python3 soundtrack_to_training.py
 
 #### How it works
 
-For each `.mp3` file in `soundtracks/`:
+For each `.mp3` file in `tracks/`:
 
 1. **Detect silence** — runs `ffmpeg silencedetect` (threshold: -30 dB, minimum duration: 0.5 s) to find silent regions at the start and end of the track.
 2. **Trim silence** — removes the leading and trailing silence, keeping only the musical content.
-3. **Segment** — divides the cleaned audio into equal-length segments so each falls in the 30–45 second range.
-   - Tracks that fit two segments do so.
-   - Tracks under ~60 seconds after trimming are kept whole (a 30 s minimum per segment is enforced).
+3. **Segment** — divides the cleaned audio into equal-length segments, each ≤ 30 s.
 
 #### Output
 
@@ -32,9 +30,11 @@ training/<trackname>_seg<N>_<duration>s.mp3
 
 Examples:
 ```
-track_01_bird_blues_f_140bpm_seg01_32s.mp3
-track_01_bird_blues_f_140bpm_seg02_32s.mp3
-track_22_minor_blues_f_138bpm_seg01_51s.mp3   (single-segment track)
+track_01_bird_blues_f_140bpm_seg01_21s.mp3
+track_01_bird_blues_f_140bpm_seg02_21s.mp3
+track_01_bird_blues_f_140bpm_seg03_21s.mp3
+track_22_minor_blues_f_138bpm_seg01_26s.mp3
+track_22_minor_blues_f_138bpm_seg02_26s.mp3   (two-segment track)
 ```
 
 #### Audio properties
@@ -56,7 +56,6 @@ All are near the top of `soundtrack_to_training.py`:
 |---|---|---|
 | `SILENCE_THRESHOLD` | `-30` dB | Volume level below which audio is considered silent |
 | `SILENCE_DURATION` | `0.5` s | Minimum silent period to be detected |
-| `MIN_SEGMENT` | `30` s | Shortest allowed segment |
-| `MAX_SEGMENT` | `45` s | Longest allowed segment |
-| `AUDIO_DIR` | `soundtracks/` | Input directory |
+| `MAX_SEGMENT` | `30` s | Maximum segment length (all segments are ≤ 30 s) |
+| `AUDIO_DIR` | `tracks/` | Input directory |
 | `OUTPUT_DIR` | `training/` | Output directory |

@@ -1,0 +1,5 @@
+genre: spiced blues
+key: db
+bpm: 130
+model_description: |
+    The jazz recording features an electric guitar solo over a progression of chords including A# major, C# major, and F# major. The mood is described as cool.

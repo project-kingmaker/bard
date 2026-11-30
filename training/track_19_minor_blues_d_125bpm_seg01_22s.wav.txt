@@ -1,0 +1,5 @@
+genre: minor blues
+key: d
+bpm: 125
+model_description: |
+    In the jazz recording, I can identify a piano playing a chord progression with a bluesy feel, and a saxophone solo that starts at approximately 3:20. There's also a transition to a higher key that occurs around 4:30. The overall mood of the piece seems to be melancholic, typical of the minor key it's in.

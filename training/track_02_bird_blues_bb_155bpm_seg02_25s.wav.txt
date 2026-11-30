@@ -1,0 +1,5 @@
+genre: bird blues
+key: bb
+bpm: 155
+model_description: |
+    The audio features a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is lively, suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is Bb major, the time signature is 4/4, and the tempo is approximately 155 BPM.

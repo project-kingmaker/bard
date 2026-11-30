@@ -1,0 +1,5 @@
+genre: bird blues
+key: ab
+bpm: 160
+model_description: |
+    In this jazz recording, I can identify a piano playing the main melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the backbeat. A guitar strums chords. There's a transition where the piano switches to a bluesy chord progression. The overall mood of the piece is relaxed and easygoing.

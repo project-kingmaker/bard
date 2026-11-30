@@ -1,0 +1,5 @@
+genre: bird blues
+key: f
+bpm: 140
+model_description: |
+    In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the backbeat. A saxophone plays a solo with a bluesy feel. There is a transition where the piano switches to a blues chord progression, and the saxophone moves into a higher register. The overall mood of the piece is relaxed and bluesy.

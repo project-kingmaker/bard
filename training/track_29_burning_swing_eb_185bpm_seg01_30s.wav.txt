@@ -1,0 +1,5 @@
+genre: burning swing
+key: eb
+bpm: 185
+model_description: |
+    The audio features a jazz instrumental with a saxophone solo and a transition into a bluesy section. The mood is upbeat. Instruments include piano, bass, drums, and electric guitar. The piece is in Eb major, with a 4/4 time signature and a tempo of 185.23 bpm.

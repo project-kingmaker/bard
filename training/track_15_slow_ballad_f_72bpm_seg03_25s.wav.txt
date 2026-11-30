@@ -1,0 +1,5 @@
+genre: slow ballad
+key: f
+bpm: 72
+model_description: |
+    The audio features a jazz piano playing a slow ballad with a chord progression of F# major, G# major, and D# minor. A drum solo is also present with a beat on the snare and kick drum. The mood of the piece is chill.

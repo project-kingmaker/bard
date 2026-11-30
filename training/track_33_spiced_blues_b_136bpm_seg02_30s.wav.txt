@@ -1,0 +1,5 @@
+genre: spiced blues
+key: b
+bpm: 136
+model_description: |
+    The audio features a complex chord progression with instruments including piano, guitar, and drums. A saxophone plays a solo in the foreground between 3:00 and 4:00. There's a transition at 5:00, which might involve a change in tempo or instruments. The mood is described as cool.

@@ -1,0 +1,5 @@
+genre: bird blues
+key: bb
+bpm: 155
+model_description: |
+    The recording features a saxophone solo over a progression of chords including G# major, A# major, and F# major. The overall mood is chill.

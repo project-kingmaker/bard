@@ -1,0 +1,5 @@
+genre: slow ballad
+key: ab
+bpm: 82
+model_description: |
+    In this jazz recording, I can identify a piano playing a slow melody with a transition to a bluesy chord progression. A saxophone plays a solo in the foreground towards the end. The overall mood of the piece is relaxed and nostalgic.

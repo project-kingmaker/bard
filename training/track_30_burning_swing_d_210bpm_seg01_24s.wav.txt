@@ -1,0 +1,5 @@
+genre: burning swing
+key: d
+bpm: 210
+model_description: |
+    The audio features a jazz recording with a saxophone solo and a transition into a bluesy section. The music is in the key of D# minor, with a tempo of 210 BPM and a 4/4 time signature.

@@ -1,0 +1,5 @@
+genre: minor blues
+key: c
+bpm: 120
+model_description: |
+    In this jazz recording, I can identify a piano playing a chord progression with a bluesy feel, likely in the key of C minor. The tempo is around 120 BPM. There's also a saxophone solo in the foreground, which adds a layer of complexity and emotion to the piece. The overall mood of the recording seems to be introspective and melancholic, typical of many jazz pieces that utilize minor keys.

@@ -1,0 +1,5 @@
+genre: medium swing
+key: g
+bpm: 128
+model_description: |
+    In the jazz recording, I can identify a saxophone playing a solo with a transition into a bluesy melody. The genre is jazz, the key is G major, the time signature is 4/4, and the tempo is 128.028 bpm.

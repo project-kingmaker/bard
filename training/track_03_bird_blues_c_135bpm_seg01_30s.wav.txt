@@ -1,0 +1,5 @@
+genre: bird blues
+key: c
+bpm: 135
+model_description: |
+    The audio features a slow-tempo jazz piece in C# minor with a 4/4 time signature and a chord progression of F# major, E major, and C# minor. A saxophone plays a solo, and the mood is described as cool.

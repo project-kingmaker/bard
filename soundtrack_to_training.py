@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice soundtracks into 30–45 second training segments."""
+"""Slice soundtracks into 30-second WAV training segments."""
 
 import math
 import os
@@ -93,7 +93,7 @@ def slice_track(
 
     output_files: list[str] = []
     for i in range(count):
-        out_path = os.path.join(output_dir, f"{base}_seg{i+1:02d}_{segment_duration:.0f}s.mp3")
+        out_path = os.path.join(output_dir, f"{base}_seg{i+1:02d}_{segment_duration:.0f}s.wav")
 
         start = leading_end + i * segment_duration
         # Last segment: include any remainder to avoid cutting mid-track silently
@@ -106,8 +106,8 @@ def slice_track(
                 "-ss", str(start),
                 "-to", str(end),
                 "-ac", "1",            # mono for training data
-                "-ar", "22050",         # sample rate
-                "-b:a", "64k",          # low-bitrate MP3 (training data, not performance)
+                "-ar", "16000",         # 16 kHz for MLX audio model
+                "-c:a", "pcm_s16le",    # WAV PCM 16-bit (MLX requirement)
                 "-map_metadata", "-1",  # strip metadata
                 out_path,
             ],

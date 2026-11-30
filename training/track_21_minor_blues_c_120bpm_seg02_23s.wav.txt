@@ -1,0 +1,5 @@
+genre: minor blues
+key: c
+bpm: 120
+model_description: |
+    In this jazz recording, I detect an electric guitar playing a bluesy melody with a transition into a fast-paced solo. The music is set in the key of C minor with a tempo of 120 BPM. A chord progression of G# major, A# minor, and F# major can be heard, creating a lively atmosphere. The guitar solo starts at approximately 3:00 and continues until 7:00.

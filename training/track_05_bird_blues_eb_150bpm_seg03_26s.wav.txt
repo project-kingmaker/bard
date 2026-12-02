@@ -1,5 +1,0 @@
-genre: bird blues
-key: eb
-bpm: 150
-model_description: |
-    The jazz recording features an organ and electric guitar playing a chill melody with a transition into a bluesy chord progression. There's also a saxophone solo in the middle of the track. The mood is easygoing.

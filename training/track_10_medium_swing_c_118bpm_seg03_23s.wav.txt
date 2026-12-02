@@ -1,5 +1,0 @@
-genre: medium swing
-key: c
-bpm: 118
-model_description: |
-    In the jazz recording, I can identify a piano playing a chord progression with a saxophone solo in between. There's also a transition to a bluesy chord progression. The overall mood of the piece is relaxed and easygoing. Notable events include a piano solo starting at 2:00 and a transition to a bluesy chord progression at 4:00.

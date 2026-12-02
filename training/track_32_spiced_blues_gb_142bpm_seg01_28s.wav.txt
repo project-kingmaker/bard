@@ -1,5 +1,0 @@
-genre: spiced blues
-key: gb
-bpm: 142
-model_description: |
-    The music features an organ and a bass guitar playing a slow, spiced blues in G# minor key with a tempo of 142 BPM. There's a chord progression of G# major and G# minor, and occasional transitions to A major. A saxophone plays a solo in the foreground. There's a mood of sadness.

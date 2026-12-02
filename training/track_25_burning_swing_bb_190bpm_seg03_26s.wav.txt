@@ -1,5 +1,0 @@
-genre: burning swing
-key: bb
-bpm: 190
-model_description: |
-    In this jazz recording, I can identify a saxophone solo that occurs between 3:00 and 4:00 minutes. There's also a transition at 2:00 minutes where the style shifts from a bluesy to a swing feel. The mood of the piece is upbeat and energetic, typical of a jazz performance.

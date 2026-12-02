@@ -1,5 +1,0 @@
-genre: bird blues
-key: g
-bpm: 145
-model_description: |
-    The audio features a jazz recording with a saxophone solo and a transition into a bluesy chord progression. The mood is relaxed and suitable for a classy restaurant or coffee shop. Instruments include piano, bass, drums, and electric guitar. The key is G minor, the time signature is 4/4, and the tempo is 145.037 bpm.

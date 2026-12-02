@@ -1,5 +1,0 @@
-genre: spiced blues
-key: gb
-bpm: 142
-model_description: |
-    The audio features a jazz spiced blues track in G# minor at a tempo of 142 BPM. Instruments include piano, bass, drums, and a guitar. A saxophone plays a solo in the foreground between the piano and bass parts. There are chord transitions between G# minor, E major, and F# major. The overall mood is chill.

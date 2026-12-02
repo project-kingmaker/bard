@@ -6,6 +6,7 @@ Usage:
 """
 
 import asyncio
+import json
 import re
 import subprocess
 import sys
@@ -22,16 +23,21 @@ AUDIO_DIR = Path(__file__).parent / "training"
 CONCURRENT = 2          # parallel model requests
 MODEL_NAME = "mlx-community/Qwen2-Audio-7B-Instruct-4bit"
 
-# Prompt — includes known metadata so the model doesn't hallucinate
+# Prompt — enriched with ID3 metadata when available
 MODEL_PROMPT = (
-    "This is a jazz recording. It is a {genre} in {key} at {bpm} BPM.\n"
+    "This is a {genre} track by {artist}, from the album '{album}'.\n"
+    "Track {track_index}: \"{title}\" in {key} at {bpm} BPM, swing {swing}%.\n"
     "Describe what instruments you hear, any solos or transitions, and the overall mood.\n"
-    "Include approximate timestamps for notable events."
+    "Include approximate timestamps for notable events within this segment."
 )
 
 SIDECAR_TEMPLATE = """genre: {genre}
 key: {key}
 bpm: {bpm}
+swing: {swing}
+title: {title}
+artist: {artist}
+album: {album}
 model_description: |
 {model_description}
 """
@@ -54,6 +60,70 @@ def parse_filename(name: str) -> tuple[str, str, int]:
     return genre, key, bpm
 
 
+def load_track_metadata(segment_path: Path) -> dict:
+    """Load metadata from the .meta.json sidecar created by soundtrack_to_training.py.
+
+    Returns a dict with genre, key, bpm, plus optional title, artist, album, swing.
+    Falls back to filename parsing if no .meta.json exists.
+    """
+    meta_path = segment_path.with_suffix(segment_path.suffix + ".meta.json")
+
+    if meta_path.exists():
+        try:
+            with open(meta_path, encoding="utf-8") as f:
+                raw = json.load(f)
+            # Flatten: genre from TCON, key/bpm from COMM if present
+            genre = raw.get("genre", "Unknown")
+            key = raw.get("key", "Unknown")
+            bpm = raw.get("bpm", 0)
+            swing = raw.get("swing", "N/A")
+            title = raw.get("title", "Unknown")
+            artist = raw.get("artist", "Unknown")
+            album = raw.get("album", "Unknown")
+            track_index = raw.get("track_number", "?")
+
+            return {
+                "genre": genre,
+                "key": key,
+                "bpm": bpm,
+                "swing": swing,
+                "title": title,
+                "artist": artist,
+                "album": album,
+                "track_index": track_index,
+            }
+        except Exception:
+            pass
+
+    # Fallback: parse from filename
+    genre, key, bpm = parse_filename(segment_path.name)
+    genre_display = genre
+    return {
+        "genre": genre_display,
+        "key": key,
+        "bpm": bpm,
+        "swing": "N/A",
+        "title": "Unknown",
+        "artist": "Unknown",
+        "album": "Unknown",
+        "track_index": "?",
+    }
+
+
+def build_prompt(metadata: dict) -> str:
+    """Format the model prompt with available metadata."""
+    return MODEL_PROMPT.format(
+        genre=metadata["genre"],
+        key=metadata["key"],
+        bpm=metadata["bpm"],
+        swing=metadata["swing"],
+        title=metadata["title"],
+        artist=metadata["artist"],
+        album=metadata["album"],
+        track_index=metadata["track_index"],
+    )
+
+
 def convert_mp3_to_wav(audio_path: Path) -> Path:
     """If audio is MP3, convert to WAV; otherwise return as-is (WAV)."""
     if audio_path.suffix == ".mp3":
@@ -72,10 +142,12 @@ def convert_mp3_to_wav(audio_path: Path) -> Path:
 async def process_one(audio_path: Path) -> str:
     """Analyze one audio file and write sidecar. Returns status string."""
     wav = convert_mp3_to_wav(audio_path)
-    base = audio_path.name
-    genre, key, bpm = parse_filename(base)
+    meta = load_track_metadata(audio_path)
+    genre = meta["genre"]
+    key = meta["key"]
+    bpm = meta["bpm"]
 
-    prompt = MODEL_PROMPT.format(genre=genre, key=key, bpm=bpm)
+    prompt = build_prompt(meta)
 
     try:
         result = model.generate(str(wav), prompt=prompt)
@@ -83,11 +155,14 @@ async def process_one(audio_path: Path) -> str:
         indented = "\n".join("    " + line for line in desc.splitlines())
 
         content = SIDECAR_TEMPLATE.format(
-            genre=genre, key=key, bpm=bpm, model_description=indented,
+            genre=genre, key=key, bpm=bpm, swing=meta["swing"],
+            title=meta["title"], artist=meta["artist"], album=meta["album"],
+            model_description=indented,
         )
     except Exception as exc:
         content = (
-            f"genre: {genre}\nkey: {key}\nbpm: {bpm}\n"
+            f"genre: {genre}\nkey: {key}\nbpm: {bpm}\nswing: {meta['swing']}\n"
+            f"title: {meta['title']}\nartist: {meta['artist']}\nalbum: {meta['album']}\n"
             f"model_description: |\n    ERROR: {exc}\n"
         )
 

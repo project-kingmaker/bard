@@ -1,5 +1,0 @@
-genre: minor blues
-key: e
-bpm: 135
-model_description: |
-    In the jazz recording, I can identify an organ, electric guitar, and a bass. There's also a drum beat with a snare emphasis on the third count. The music transitions between B major, A# minor, and F# major chords. There's a bluesy feel with a slow tempo, making it suitable for a Sunday morning懒床派对.

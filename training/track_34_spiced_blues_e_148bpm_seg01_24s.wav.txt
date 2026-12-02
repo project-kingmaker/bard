@@ -1,5 +1,0 @@
-genre: spiced blues
-key: e
-bpm: 148
-model_description: |
-    The jazz recording features an organ and guitar. There's a transition at approximately 3:00, after which the guitar becomes the main melody. The overall mood is chill.

@@ -1,5 +1,0 @@
-genre: medium swing
-key: f
-bpm: 124
-model_description: |
-    In the jazz recording, I can identify a piano playing chords and a melody, a saxophone solo, and a transition to a bluesy section. The overall mood seems to be relaxed and easygoing.柴可夫斯基的《胡桃夹子》是F#大调，4/4拍子。

@@ -1,5 +1,0 @@
-genre: slow ballad
-key: c
-bpm: 76
-model_description: |
-    In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a slow ballad beat with brushes, creating a relaxed atmosphere. A saxophone plays a short solo in the middle of the track. The overall mood of the track is chill and suitable for a classy restaurant or a coffee shop.

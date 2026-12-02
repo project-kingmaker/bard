@@ -1,60 +1,50 @@
 # bard
 
-## Scripts
+**End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon (MLX).**
 
-### `generate_sidecars.py`
+[![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-MLX-000000?style=flat&logo=apple&logoColor=white)](https://github.com/ml-explore/mlx)
+[![Stable Audio 3](https://img.shields.io/badge/Base_Model-Stable_Audio_3.0_Small-6366f1?style=flat)](https://github.com/Stability-AI/stable-audio-3)
+[![HF LoRA](https://img.shields.io/badge/🤗_Hugging_Face-sm--music--lofi--jazz--lora-FFD21E?style=flat)](https://huggingface.co/itslenoid/sm-music-lofi-jazz-lora)
+[![HF Fused](https://img.shields.io/badge/🤗_Hugging_Face-sm--music--lofi--jazz--fused-FFD21E?style=flat)](https://huggingface.co/itslenoid/sm-music-lofi-jazz-fused)
 
-Generates `.wav.txt` sidecar files for each audio segment in `training/` using **Qwen2-Audio-7B-Instruct** (MLX, runs locally on Apple Silicon).
+`bard` turns raw MP3 collections into a curated, richly captioned training dataset and fine-tunes **Stable Audio 3.0 Small (`sm-music`)** locally on a 16 GB M1 Pro — no cloud GPUs required.
 
-#### Usage
+---
 
-```bash
-python3 generate_sidecars.py
+## Published Models
+
+This repository was used to train and publish two lo-fi jazz models on Hugging Face:
+
+| Model | Type | Size | Best For |
+|---|---|---|---|
+| [`itslenoid/sm-music-lofi-jazz-lora`](https://huggingface.co/itslenoid/sm-music-lofi-jazz-lora) | DoRA Adapter (`dora-rows`, rank 8) | 9.6 MB | Lightweight adapter loaded on top of `sm-music` via `--lora` |
+| [`itslenoid/sm-music-lofi-jazz-fused`](https://huggingface.co/itslenoid/sm-music-lofi-jazz-fused) | Fused Standalone Weights | Full model | Direct inference without needing to load/merge a separate adapter |
+
+---
+
+## Pipeline Architecture
+
+```mermaid
+flowchart LR
+    A["tracks/*.mp3<br/>(120 tracks, 5 genres)"] -->|"soundtrack_to_training.py<br/>ffmpeg silencedetect + ID3"| B["training/*.wav + .meta.json<br/>(507 × 16kHz mono segments)"]
+    B -->|"generate_sidecars.py<br/>Qwen2-Audio-7B-Instruct (MLX)"| C["training/*.wav.txt<br/>(context-aware captions)"]
+    C -->|"pre_encode_mlx.py<br/>same-s codec"| D["output/latents/lofi-mix/<br/>(507 .npy + .json pairs)"]
+    D -->|"lora_train_mlx.py<br/>DoRA rank 8, 1000 steps"| E["lofi-jazz-lora.safetensors<br/>(9.6 MB adapter)"]
+    E -->|"sa3 --lora"| F["Generated Lo-Fi Jazz<br/>(~9s per 45s clip)"]
 ```
 
-#### How it works
+### Key Results (16 GB M1 Pro)
 
-1. Loads the model `mlx-community/Qwen2-Audio-7B-Instruct-4bit` (~6.5 GB, stays in RAM).
-2. Reads ID3 metadata from the companion `.meta.json` (written by `soundtrack_to_training.py`) — title, artist, album, genre, key, BPM, and swing %. Falls back to filename parsing for older segments without one.
-3. Sends the segment + a prompt enriched with that metadata to the model so the description is context-aware.
-4. Writes `track_XX_……_segNN_Xss.wav.txt` alongside each segment.
-5. Processes 2 segments concurrently; total time ≈ 51 × duration-of-one-inference.
-6. If an `.mp3` segment is encountered, it is automatically converted to WAV first.
+- **Dataset:** 120 source MP3 tracks → **507** silence-trimmed, 16 kHz mono WAV segments (23–30 s each) across 5 lo-fi jazz subgenres.
+- **Automated Captioning:** Context-aware `.wav.txt` sidecars generated locally with **Qwen2-Audio-7B-Instruct-4bit** (~6.5 GB RAM) enriched with ID3 metadata (key, BPM, swing %, genre).
+- **Training Efficiency:** 1,000 DoRA steps (~2 epochs) completed in **1,919 s (~32 min)** with gradient checkpointing (~4.3 GB peak RAM).
+- **Inference Speed & Footprint:** **~9 s** wall time per 45 s stereo clip at **~2.3 GB** peak unified memory.
 
-#### Sidecar format
+---
 
-```
-genre: Rainy Rhodes Chill
-key: C
-bpm: 75
-swing: 58
-title: Lo-Fi Jazz #001 - Rainy Rhodes Chill in C
-artist: Lo-Fi Jazz Trio
-album: 120 Lo-Fi Jazz Sessions
-model_description: |
-    A Rainy Rhodes Chill in C at 75 BPM with 58% swing. A Rhodes piano plays a mellow chord progression...
-```
+## Dataset Preparation
 
-#### Prerequisites
-
-```bash
-pip install mutagen      # soundtrack_to_training.py (read ID3 tags)
-pip install mlx-audio    # generate_sidecars.py (Qwen2-Audio model)
-```
-
-The first run of `generate_sidecars.py` will download the model from Hugging Face (~6.5 GB).
-
-#### Configurable parameters
-
-All are near the top of `generate_sidecars.py`:
-
-| Variable | Default | Meaning |
-|---|---|---|
-| `AUDIO_DIR` | `training/` | Directory containing `.wav` segments |
-| `CONCURRENT` | `2` | Number of simultaneous model requests |
-| `MODEL_NAME` | `mlx-community/Qwen2-Audio-7B-Instruct-4bit` | Model to load (4-bit quantized for Apple Silicon) |
-
-### `soundtrack_to_training.py`
+### 1. `soundtrack_to_training.py`
 
 Slices audio tracks from `tracks/` into 30-second WAV segments for training, and writes them to `training/`.
 
@@ -68,7 +58,7 @@ python3 soundtrack_to_training.py
 
 For each `.mp3` file in `tracks/`:
 
-1. **Read ID3 metadata** — extracts title, artist, album, genre (TCON), track number (TRCK) from the MP3 tags, and key, BPM, and swing % from the comment tag (e.g. `Key: C, BPM: 75, Swing: 58%`).
+1. **Read ID3 metadata** — extracts title, artist, album, genre (`TCON`), track number (`TRCK`) from the MP3 tags, and key, BPM, and swing % from the comment tag (e.g. `Key: C, BPM: 75, Swing: 58%`).
 2. **Detect silence** — runs `ffmpeg silencedetect` (threshold: -30 dB, minimum duration: 0.5 s) to find silent regions at the start and end of the track.
 3. **Trim silence** — removes the leading and trailing silence, keeping only the musical content.
 4. **Segment** — divides the cleaned audio into equal-length segments, each ≤ 30 s.
@@ -78,12 +68,13 @@ For each `.mp3` file in `tracks/`:
 
 Segments are written to `training/` as WAV files with the naming pattern:
 
-```
+```text
 training/<trackname>_seg<N>_<duration>s.wav
 ```
 
 Examples:
-```
+
+```text
 track_001_rainy_rhodes_chill_C_75bpm_seg01_29s.wav
 track_001_rainy_rhodes_chill_C_75bpm_seg01_29s.wav.meta.json
 track_001_rainy_rhodes_chill_C_75bpm_seg02_29s.wav
@@ -146,9 +137,65 @@ All are near the top of `soundtrack_to_training.py`:
 | `AUDIO_DIR` | `tracks/` | Input directory |
 | `OUTPUT_DIR` | `training/` | Output directory |
 
+---
+
+### 2. `generate_sidecars.py`
+
+Generates `.wav.txt` sidecar files for each audio segment in `training/` using **Qwen2-Audio-7B-Instruct** (MLX, runs locally on Apple Silicon).
+
+#### Usage
+
+```bash
+python3 generate_sidecars.py
+```
+
+#### How it works
+
+1. Loads the model `mlx-community/Qwen2-Audio-7B-Instruct-4bit` (~6.5 GB, stays in RAM).
+2. Reads ID3 metadata from the companion `.meta.json` (written by `soundtrack_to_training.py`) — title, artist, album, genre, key, BPM, and swing %. Falls back to filename parsing for older segments without one.
+3. Sends the segment + a prompt enriched with that metadata to the model so the description is context-aware.
+4. Writes `track_XX_……_segNN_Xss.wav.txt` alongside each segment.
+5. Processes 2 segments concurrently; total time ≈ 51 × duration-of-one-inference.
+6. If an `.mp3` segment is encountered, it is automatically converted to WAV first.
+
+#### Sidecar format
+
+```yaml
+genre: Rainy Rhodes Chill
+key: C
+bpm: 75
+swing: 58
+title: Lo-Fi Jazz #001 - Rainy Rhodes Chill in C
+artist: Lo-Fi Jazz Trio
+album: 120 Lo-Fi Jazz Sessions
+model_description: |
+    A Rainy Rhodes Chill in C at 75 BPM with 58% swing. A Rhodes piano plays a mellow chord progression...
+```
+
+#### Prerequisites
+
+```bash
+pip install mutagen      # soundtrack_to_training.py (read ID3 tags)
+pip install mlx-audio    # generate_sidecars.py (Qwen2-Audio model)
+```
+
+The first run of `generate_sidecars.py` will download the model from Hugging Face (~6.5 GB).
+
+#### Configurable parameters
+
+All are near the top of `generate_sidecars.py`:
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `AUDIO_DIR` | `training/` | Directory containing `.wav` segments |
+| `CONCURRENT` | `2` | Number of simultaneous model requests |
+| `MODEL_NAME` | `mlx-community/Qwen2-Audio-7B-Instruct-4bit` | Model to load (4-bit quantized for Apple Silicon) |
+
+---
+
 ## LoRA Fine-Tuning (Stable Audio 3)
 
-Trained a **Stable Audio 3.0 Small (sm-music) LoRA adapter** on 507 lo-fi jazz segments (120 source tracks across 5 genres) to generate novel lo-fi jazz on Apple Silicon (MLX).
+Trained a **Stable Audio 3.0 Small (`sm-music`) LoRA adapter** on 507 lo-fi jazz segments (120 source tracks across 5 genres) to generate novel lo-fi jazz on Apple Silicon (MLX).
 
 ### Setup
 
@@ -177,7 +224,7 @@ Segments range 23–30 seconds; shorter clips receive silence padding up to the 
 
 ### Step 1 — Pre-encode to Latents
 
-Converts WAV segments to latent representations using the codec encoder (pairs with sm-music).
+Converts WAV segments to latent representations using the codec encoder (pairs with `sm-music`).
 
 ```bash
 cd stable-audio-3/optimized/mlx/
@@ -221,7 +268,7 @@ cd stable-audio-3/optimized/mlx/
 | Rank / alpha | 8 / 8 | Lower rank to avoid overfitting on 507 samples |
 | Learning rate | 3e-4 | Moderate LR for stable fine-tuning |
 | Max steps | 1000 | ~2 full passes through 507 samples |
-| Latent crop length | 1300 | sm-music default (~120 s), with random cropping |
+| Latent crop length | 1300 | `sm-music` default (~120 s), with random cropping |
 | Gradient checkpointing | enabled | Reduces memory (~4.3 GB peak on 16 GB M1 Pro) |
 | MLX compilation | enabled | Speeds up inference |
 | CFG dropout | 0.1 | Classifier-free guidance dropout for robustness |
@@ -244,7 +291,9 @@ cd stable-audio-3/optimized/mlx/
 
 **Generation params:** 16 sampling steps, CFG 3.0, fp16 DiT compute. Each ~9 s wall time on M1 Pro.
 
-### Comparison: LoRA vs Base
+---
+
+## Comparison: LoRA vs Base
 
 All 6 LoRA-generated clips have matching base (no LoRA) counterparts with identical prompts and parameters. Both sets are in `output/lofi/`:
 
@@ -259,7 +308,9 @@ All 6 LoRA-generated clips have matching base (no LoRA) counterparts with identi
 
 Total: 12 WAV files (6 LoRA + 6 Base), 4.5 minutes of audio.
 
-### Resource usage
+---
+
+## Resource Usage
 
 | Stage | Peak RAM |
 |---|---|

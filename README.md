@@ -48,6 +48,8 @@ flowchart LR
 
 Slices audio tracks from `tracks/` into 30-second WAV segments for training, and writes them to `training/`.
 
+> Source MP3s in `tracks/` were generated using [synthetic-conductor](https://github.com/project-kingmaker/synthetic-conductor).
+
 #### Usage
 
 ```bash

@@ -1,5 +1,0 @@
-genre: spiced blues
-key: ab
-bpm: 134
-model_description: |
-    The audio features a jazz recording with a spiced blues in Ab major at 134 BPM. Instruments include piano, guitar, and drums. A saxophone plays a solo, and there's a transition to a bluesy chord progression. The mood is warm and easygoing.

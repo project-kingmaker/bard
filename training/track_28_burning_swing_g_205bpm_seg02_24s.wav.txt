@@ -1,5 +1,0 @@
-genre: burning swing
-key: g
-bpm: 205
-model_description: |
-    The audio features a jazz recording with a saxophone solo and a transition into a bluesy section. Instruments include piano, bass, drums, and electric guitar. The mood is upbeat.

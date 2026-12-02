@@ -1,5 +1,0 @@
-genre: medium swing
-key: bb
-bpm: 120
-model_description: |
-    In the jazz recording, I can identify a piano playing a chord progression with a bluesy feel, suitable for a scene in a movie taking place in a semi-rural area of France. A transition occurs when a saxophone joins, adding a layer of complexity to the melody. The overall mood of the piece is complex, blending elements of jazz with a sense of narrative剧情.

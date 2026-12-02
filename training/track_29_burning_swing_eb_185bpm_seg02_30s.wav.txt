@@ -1,5 +1,0 @@
-genre: burning swing
-key: eb
-bpm: 185
-model_description: |
-    The audio features a jazz instrumental with an electric guitarist and a vibraphone. There's a transition to a piano solo at the 3-minute mark. The overall mood is chill.

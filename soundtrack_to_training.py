@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Slice soundtracks into 30-second WAV training segments."""
 
+import json
 import math
 import os
 import re
@@ -12,6 +13,78 @@ SILENCE_DURATION = 0.5   # seconds
 MAX_SEGMENT = 30         # seconds (all segments must fit Qwen2-Audio-7B-Instruct limit)
 AUDIO_DIR = os.path.join(os.path.dirname(__file__), "tracks")
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "training")
+
+try:
+    from mutagen.mp3 import MP3
+    from mutagen.id3 import ID3
+    HAS_MUTAGEN = True
+except ImportError:
+    HAS_MUTAGEN = False
+
+
+def get_track_metadata(mp3_path: str) -> dict | None:
+    """Extract ID3 metadata from an MP3 file.
+
+    Returns a dict with title, artist, album, genre, key, bpm, swing,
+    track_number, and source_duration — or None on failure.
+    """
+    if not HAS_MUTAGEN:
+        return None
+    try:
+        audio = MP3(mp3_path)
+        tags = audio.tags
+        if not tags:
+            return None
+
+        def tag(key, default=""):
+            try:
+                return str(tags.get(key, default)) if key in tags else default
+            except Exception:
+                return default
+
+        info = {
+            "title": tag("TIT2"),
+            "artist": tag("TPE1"),
+            "album": tag("TALB"),
+            "genre": tag("TCON"),
+            "track_number": tag("TRCK", "0"),
+            "source_duration": audio.info.length,
+        }
+
+        # Extract key, bpm, swing from COMM (comment) tag like:
+        # "Key: C, BPM: 75, Swing: 58%"
+        comment = tag("COMM::und", "") or tag("COMM", "")
+        if comment:
+            import re as _re
+            km = _re.search(r"Key:\s*([A-Za-z0-9#]+)", comment)
+            bm = _re.search(r"BPM:\s*(\d+)", comment)
+            sm = _re.search(r"Swing:\s*(\d+)%", comment)
+            if km:
+                info["key"] = km.group(1)
+            if bm:
+                info["bpm"] = int(bm.group(1))
+            if sm:
+                info["swing"] = int(sm.group(1))
+
+        return info
+    except Exception:
+        return None
+
+
+def write_meta_json(segment_wav_path: str, track_meta: dict,
+                    segment_index: int, segment_start: float,
+                    segment_duration: float) -> str:
+    """Write a .meta.json sidecar next to the WAV segment."""
+    meta_path = segment_wav_path + ".meta.json"
+    meta = {
+        **track_meta,
+        "segment_index": segment_index,
+        "segment_start": round(segment_start, 2),
+        "segment_duration": round(segment_duration, 2),
+    }
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, indent=2, ensure_ascii=False)
+    return meta_path
 
 
 def run(cmd: list[str], **kw):
@@ -80,11 +153,15 @@ def slice_track(
     output_dir: str,
     leading_end: float,
     trim_end: float,
+    track_meta: dict | None,
 ) -> list[str]:
-    """Slice the trimmed audio into 30–45s segments. Returns list of output files."""
+    """Slice the trimmed audio into ~30s segments.
+
+    Returns list of output WAV paths.  Writes a .meta.json beside each WAV.
+    """
     trimmed_duration = trim_end - leading_end
 
-    # Divide into equal 30s segments; the last segment gets any remainder (≤ 30s)
+    # Divide into equal ~30s segments; the last segment gets any remainder
     count = math.ceil(trimmed_duration / MAX_SEGMENT)
 
     segment_duration = trimmed_duration / count
@@ -108,12 +185,16 @@ def slice_track(
                 "-ac", "1",            # mono for training data
                 "-ar", "16000",         # 16 kHz for MLX audio model
                 "-c:a", "pcm_s16le",    # WAV PCM 16-bit (MLX requirement)
-                "-map_metadata", "-1",  # strip metadata
+                "-map_metadata", "-1",  # strip metadata (keep source clean)
                 out_path,
             ],
             check=True, capture_output=True,
         )
         output_files.append(out_path)
+
+        # Write metadata sidecar if available
+        if track_meta:
+            write_meta_json(out_path, track_meta, i + 1, start, duration_out)
 
     return output_files
 
@@ -136,6 +217,9 @@ def main():
         path = os.path.join(AUDIO_DIR, mp3)
         print(f"Processing {mp3} ...", end=" ", flush=True)
 
+        # Read source track metadata (preserves ID3 tags)
+        track_meta = get_track_metadata(path)
+
         duration = get_duration(path)
 
         regions = detect_silence(path)
@@ -151,7 +235,7 @@ def main():
                 parts.append(f"-{duration - trim_end:.1f}s silence")
             trimmed_note = f" ({', '.join(parts)}, {actual_duration:.1f}s)"
 
-        files = slice_track(path, OUTPUT_DIR, leading_end, trim_end)
+        files = slice_track(path, OUTPUT_DIR, leading_end, trim_end, track_meta)
 
         print(f"{actual_duration:.1f}s → {len(files)} segment(s){trimmed_note}")
         total_segments += len(files)

@@ -1,5 +1,0 @@
-genre: minor blues
-key: d
-bpm: 125
-model_description: |
-    In the jazz recording, I can identify a piano playing the melody with a bass doing chromatic and moving lines behind. A drum kit is playing a swing pattern with a snare on the backbeat. A guitar strums chords. There is a transition at approximately 2:30 when the piano switches to a bluesy chord progression. The overall mood of the piece is bluesy and easygoing.

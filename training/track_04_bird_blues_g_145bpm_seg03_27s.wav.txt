@@ -1,5 +1,0 @@
-genre: bird blues
-key: g
-bpm: 145
-model_description: |
-    In the jazz recording, I can identify a piano playing the main melody with a saxophone solo in between. There's also a bass guitar and an electric guitar providing backing. The overall mood of the piece is chill and easygoing. Notable events include a piano solo from 2:30 to 4:00 and a saxophone solo from 4:00 to 6:00.

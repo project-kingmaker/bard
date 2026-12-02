@@ -1,4 +1,4 @@
-# bard
+# Bard 🎸
 
 **End-to-end local audio dataset curation, multimodal captioning, and DoRA fine-tuning pipeline for Stable Audio 3 on Apple Silicon (MLX).**
 

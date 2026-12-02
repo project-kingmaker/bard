@@ -145,3 +145,129 @@ All are near the top of `soundtrack_to_training.py`:
 | `MAX_SEGMENT` | `30` s | Maximum segment length (all segments are ≤ 30 s) |
 | `AUDIO_DIR` | `tracks/` | Input directory |
 | `OUTPUT_DIR` | `training/` | Output directory |
+
+## LoRA Fine-Tuning (Stable Audio 3)
+
+Trained a **Stable Audio 3.0 Small (sm-music) LoRA adapter** on 507 lo-fi jazz segments (120 source tracks across 5 genres) to generate novel lo-fi jazz on Apple Silicon (MLX).
+
+### Setup
+
+```bash
+# Clone Stable Audio 3 repo
+git clone https://github.com/Stability-AI/stable-audio-3
+cd stable-audio-3/optimized/mlx/
+
+# Install dependencies (creates .venv)
+bash install.sh
+```
+
+### Data
+
+507 segments from 120 source MP3 tracks across 5 lo-fi jazz genres:
+
+| Genre | Tracks |
+|---|---|
+| Rainy Rhodes Chill | 14 |
+| Midnight Study Beats | 24 |
+| Noir Minor Lo-Fi | 30 |
+| Neo-Soul & Jazz Hop | 24 |
+| Reharmonized Tape Loops | 24 |
+
+Segments range 23–30 seconds; shorter clips receive silence padding up to the model's crop length.
+
+### Step 1 — Pre-encode to Latents
+
+Converts WAV segments to latent representations using the codec encoder (pairs with sm-music).
+
+```bash
+cd stable-audio-3/optimized/mlx/
+.venv/bin/python scripts/pre_encode_mlx.py \
+    --audio-dir /Users/leonid/src/bard/training/ \
+    --latents-dir /Users/leonid/src/bard/output/latents/lofi-mix/ \
+    --codec-preset same-s \
+    --force
+```
+
+Output: 507 `.npy` + `.json` pairs (3 min 15 s wall time, 0 errors).
+
+### Step 2 — Train LoRA Adapter
+
+```bash
+cd stable-audio-3/optimized/mlx/
+.venv/bin/python scripts/lora_train_mlx.py \
+    --dit sm-music \
+    --latents-dir /Users/leonid/src/bard/output/latents/lofi-mix/ \
+    --lr 3e-4 \
+    --name lofi-jazz-lora \
+    --adapter-type dora-rows \
+    --rank 8 \
+    --alpha 8 \
+    --max-steps 1000 \
+    --latent-crop-length 1300 \
+    --random-crop \
+    --timestep-sampler uniform \
+    --dist-shift full \
+    --cfg-dropout-prob 0.1 \
+    --grad-checkpoint \
+    --compile 2>&1
+```
+
+**Key parameters:**
+
+| Parameter | Value | Rationale |
+|---|---|---|
+| Base model | `sm-music` | Stable Audio 3 Small Music (3.6 GB, ~50 M params) |
+| Adapter type | `dora-rows` | Direction-optimized LoRA with row-wise decomposition |
+| Rank / alpha | 8 / 8 | Lower rank to avoid overfitting on 507 samples |
+| Learning rate | 3e-4 | Moderate LR for stable fine-tuning |
+| Max steps | 1000 | ~2 full passes through 507 samples |
+| Latent crop length | 1300 | sm-music default (~120 s), with random cropping |
+| Gradient checkpointing | enabled | Reduces memory (~4.3 GB peak on 16 GB M1 Pro) |
+| MLX compilation | enabled | Speeds up inference |
+| CFG dropout | 0.1 | Classifier-free guidance dropout for robustness |
+| Dist-shift | full | Distribution shift augmentation |
+
+**Training results:** 1000 steps in 1919 s (~32 min). Final checkpoint at `output/runs/lofi-jazz-lora/<uuid>/checkpoints/lofi-jazz-lora-step=1000-epoch=1.safetensors` (9.6 MB).
+
+### Step 3 — Generate
+
+Run `sa3` with `--lora` pointing to the trained checkpoint. **Important: run generations sequentially** — MLX metal compilation causes severe contention when multiple `sa3` instances run in parallel (10 s solo vs 30+ s with 2 parallel).
+
+```bash
+cd stable-audio-3/optimized/mlx/
+./sa3 \
+    --prompt "lofi jazz, warm piano, soft drums, chill mood, 70 bpm" \
+    --dit sm-music --decoder same-s --seconds 45 --steps 16 --cfg 3.0 \
+    --lora output/runs/lofi-jazz-lora/*/checkpoints/lofi-jazz-lora-step=1000-epoch=1.safetensors \
+    --out output/lofi/01_warm_piano.wav
+```
+
+**Generation params:** 16 sampling steps, CFG 3.0, fp16 DiT compute. Each ~9 s wall time on M1 Pro.
+
+### Comparison: LoRA vs Base
+
+All 6 LoRA-generated clips have matching base (no LoRA) counterparts with identical prompts and parameters. Both sets are in `output/lofi/`:
+
+| Track | LoRA file | Base file | Duration |
+|---|---|---|---|
+| Warm piano, soft drums | `01_warm_piano.wav` | `base_01_warm_piano.wav` | 45 s |
+| Midnight study beats | `02_midnight_study.wav` | `base_02_midnight_study.wav` | 50 s |
+| Noir minor, moody sax | `03_noir_minor.wav` | `base_03_noir_minor.wav` | 45 s |
+| Neo-soul jazz hop | `04_neosoul_jazzhop.wav` | `base_04_neosoul_jazzhop.wav` | 50 s |
+| Reharmonized tape loops | `05_reharmonized_tape.wav` | `base_05_reharmonized_tape.wav` | 50 s |
+| Rainy day coffee shop | `06_rainy_day.wav` | `base_06_rainy_day.wav` | 50 s |
+
+Total: 12 WAV files (6 LoRA + 6 Base), 4.5 minutes of audio.
+
+### Resource usage
+
+| Stage | Peak RAM |
+|---|---|
+| T5Gemma encode | ~748 MB |
+| Conditioning | ~540 MB |
+| DiT load | ~1.9 GB |
+| DiT sample | ~2.3 GB ← max |
+| Decoder | ~690 MB |
+| Unpatch + WAV | ~260 MB |
+
+Peak unified memory ~2.3 GB — well within the 16 GB M1 Pro.
